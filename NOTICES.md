@@ -6,7 +6,7 @@ Inspired by Jan Helin's [A Very Fusion Christmas](https://github.com/jfhelin/a-v
 - [Microsoft Azure Speech MAI-Voice-2.1](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) (public preview), `en-US-Harper` in `narrator` style for the film and teaser. `en-US-Sage` and `en-GB-Harry` are auditions only. Generated under Microsoft Azure service terms.
 - Offline alignment: [wav2vec2-base-960h](https://huggingface.co/Xenova/wav2vec2-base-960h) (Apache-2.0) via ONNX Runtime (MIT). Printable geometry: [Manifold](https://github.com/elalish/manifold) (Apache-2.0), build only.
 - Original Web Audio tones and synthesized noise; no sampled music. Georgia, Segoe UI and Consolas are system font preferences only; no fonts are distributed.
-- Three.js and OrbitControls (MIT), Vite and Vitest (MIT), TypeScript and Playwright (Apache-2.0). GitHub contribution data from the GitHub GraphQL API.
+- Three.js and OrbitControls (MIT), Vite, Vitest and Zod (MIT), TypeScript and Playwright (Apache-2.0). GitHub contribution data from the GitHub GraphQL API. Voice credits above describe the shipped profile; update them when distributing a different recording.
 
 ## Three.js
 

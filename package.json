@@ -8,10 +8,10 @@
   },
   "scripts": {
     "data": "node scripts/fetch-data.ts",
-    "stl": "node scripts/stl.ts",
-    "start": "npm run stl && vite",
-    "build": "tsc --noEmit && npm run stl && vite build",
-    "test": "vitest run tests/film.test.ts tests/stl.test.ts",
+    "stl": "node scripts/stage.ts --print-only",
+    "start": "node scripts/stage.ts && vite",
+    "build": "node scripts/stage.ts && tsc --noEmit && vite build",
+    "test": "node scripts/stage.ts && vitest run --dir tests .test.ts",
     "review": "npm run build && playwright test"
   },
   "dependencies": {
@@ -24,6 +24,7 @@
     "manifold-3d": "^4.0.0",
     "typescript": "~5.9.3",
     "vite": "^7.3.8",
-    "vitest": "^4.0.0"
+    "vitest": "^4.0.0",
+    "zod": "^4.1.0"
   }
 }

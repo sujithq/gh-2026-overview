@@ -1,9 +1,9 @@
 import './style.css'
-import { type City, format, monthName, rank, top, transform } from './data'
-import { districts } from './config/districts'
+import { type City, format, monthName, printWidth, rank, top, transform } from './data'
+import { districts, displayName, modelLabel, username, year } from './config/districts'
 import { modelURL, scene } from './scene'
 import { Sound } from './sound'
-import { duration, landing, printDuration, tail, timeline, visits, type Stop, type Visit } from '../story/timeline'
+import { duration, landing, printDuration, tail, timeline, visits, type Stop } from '../story/timeline'
 
 const el = (id: string) => document.getElementById(id)!
 function button(parent: HTMLElement, text: string, action: () => void) {
@@ -18,10 +18,16 @@ function error(reason: unknown) {
   el('error').textContent = `Playback unavailable: ${String(reason)}. Reload to retry.`
 }
 window.addEventListener('unhandledrejection', event => error(event.reason))
-fetch(`${import.meta.env.BASE_URL}data/2026.json`).then(response => {
+document.title = `Skyline ${year} · The City of Commits`
+el('year').textContent = String(year)
+el('owner').textContent = displayName.toUpperCase()
+fetch(`${import.meta.env.BASE_URL}data/${year}.json`).then(response => {
   if (!response.ok) throw Error('Calendar missing')
   return response.json()
-}).then(snapshot => run(transform(snapshot))).catch(error)
+}).then(snapshot => {
+  if (snapshot.username !== username || snapshot.year !== year) throw Error('Calendar does not match this film')
+  run(transform(snapshot))
+}).catch(error)
 
 function run(city: City) {
   const canvas = document.querySelector('canvas')!, nav = document.querySelector('nav')!
@@ -50,21 +56,23 @@ function run(city: City) {
     canvas.hidden = true
     flat.hidden = false
     const grid = document.createElement('div'), table = document.createElement('table')
-    table.createCaption().textContent = 'Daily activity · 2026'
+    grid.style.gridTemplateColumns = `repeat(${city.weeks.length},minmax(9px,1fr))`
+    table.createCaption().textContent = `Daily activity · ${year}`
     table.insertAdjacentHTML('beforeend','<tr><th>Date</th><th>Contributions</th><th>District</th></tr>')
     for (const d of city.days) {
       const cell = button(grid,'', () => inspect(d.i))
       cell.setAttribute('aria-label', `${d.date}: ${d.count}`)
       cell.style.gridArea = `${d.row+1} / ${d.week+1}`
       cell.style.background = districts[d.district].color
-      cell.style.opacity = String(.1 + .9*Math.sqrt(d.count/city.days[city.peaks[0]].count))
+      cell.style.opacity = String(.1 + .9*Math.sqrt(d.count/(city.days[city.peaks[0]]?.count ?? 1)))
       const row = table.insertRow()
       for (const value of [d.date,d.count,districts[d.district].name]) row.insertCell().textContent = String(value)
     }
     flat.append(grid,table)
   }
   el('date').textContent = `Data as of ${city.asOf}`
-  el('runtime').textContent = `${Math.floor(duration/60)} MIN ${String(Math.round(duration%60)).padStart(2,'0')} SEC   /   INTERACTIVE FILM   /   SOUND ON`
+  const seconds = Math.round(duration)
+  el('runtime').textContent = `${Math.floor(seconds/60)} MIN ${String(seconds%60).padStart(2,'0')} SEC   /   INTERACTIVE FILM   /   SOUND ON`
   const overview = chapters[1].cues[0].shot
   view?.show(overview,mode,true)
   function controls() {
@@ -131,7 +139,7 @@ function run(city: City) {
         if (current !== version) return
         view?.printModel()
         el('label').textContent = 'Made to print'
-        el('detail').textContent = 'sujithq 2026 · 142.5 × 28.5 × 35 mm'
+        el('detail').textContent = `${modelLabel} · ${printWidth(city)} × 28.5 × ${city.total ? 35 : 10} mm`
         el('track').style.setProperty('--progress','100%')
         download.hidden = false
         begins = sound.context.currentTime
@@ -159,7 +167,7 @@ function run(city: City) {
       skip.hidden = true
     }
     if (kind === 'route') {
-      for (const key of Object.keys(visits) as Visit[]) {
+      for (const key of Object.keys(visits)) {
         const d = districts[visits[key]]
         button(choices,d.name,() => {
           chapters = timeline(city,key)
@@ -189,7 +197,7 @@ function run(city: City) {
     view?.show({ ...overview, scene: 'night' },mode)
     document.body.dataset.season = 'night'
     explore.innerHTML = `<small>FREE EXPLORE</small><h2>${city.total.toLocaleString('en-US')} contributions</h2>
-      <p>${monthName(rank(city.months)[0])} led · ${city.streak.length} days in a row</p>`
+      <p>${city.total ? `${monthName(rank(city.months)[0])} led · ${city.streak.length} ${city.streak.length === 1 ? 'day' : 'days'} in a row` : 'No active days'}</p>`
     const details = document.createElement('details')
     details.innerHTML = '<summary>Districts & top repositories</summary>'
     const list = document.createElement('div')

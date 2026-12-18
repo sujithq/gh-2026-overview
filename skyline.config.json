@@ -1,0 +1,31 @@
+{
+  "username": "sujithq",
+  "displayName": "Sujith Quintelier",
+  "year": 2026,
+  "exclude": ["sujithq/sujithq.github.io.dev"],
+  "districts": [
+    { "id": "energy", "name": "Energy & Solar", "color": "#ffd477", "repos": ["myenergy", "solar-home", "solar-systray-rust", "energy", "energy-invoice-dashboard", "solar-agent-character"] },
+    { "id": "finops", "name": "Copilot FinOps & AI cost", "color": "#50edcf", "repos": ["gh-cost-compass", "gh-cp-cost-compass", "copilot-finops-demo", "ai-capacity-compas", "ghccp", "ptu"] },
+    { "id": "finance", "name": "Finance apps", "color": "#f699bb", "repos": ["beursrally", "optionslab", "mycrypto"] },
+    { "id": "evaluation", "name": "Model evaluation", "color": "#ae9dff", "repos": ["model-evaluator", "model-meridian"] },
+    { "id": "platform", "name": "Copilot & platform engineering", "color": "#70bcff", "repos": ["copilot-harness-regression", "dotnet-stacked-pr-demo", "nexus-nuget-quarantine-poc", "hackathon2026", "glow", "flightrecorder", "afd-waf", "gh-copilot-cli-model-switcher", "ghcp-monitor"] },
+    { "id": "web", "name": "Personal & web", "color": "#ff9068", "repos": ["sujithq", "sujithq.github.io", "career", "ms-learn", "rally", "upptime"] },
+    { "id": "other", "name": "Other", "color": "#91a8bc", "repos": [] }
+  ],
+  "featured": ["energy", "web", "platform"],
+  "narrator": {
+    "engine": "mai",
+    "voice": "Harper",
+    "locale": "en-US",
+    "style": "narrator",
+    "auditions": ["en-US-Harper", "en-US-Sage", "en-GB-Harry"],
+    "kokoroVoice": "af_heart",
+    "pronunciations": {
+      "Quintelier": "Kwin tuh leer",
+      "sujithq": "Sujith Q",
+      "FinOps": "Fin Ops",
+      "Copilot": "Co pilot",
+      "myenergy": "my energy"
+    }
+  }
+}

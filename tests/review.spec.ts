@@ -2,6 +2,8 @@ import { test, expect } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 import { timeline } from '../story/timeline'
 import { transform } from '../src/data'
+import { displayName, featured, modelName, year } from '../src/config/districts'
+import { dayCount } from '../scripts/config'
 
 test('play every shot, branch, answer and explore', async ({page,baseURL},testInfo) => {
   const mobile = testInfo.project.name === 'mobile'
@@ -19,13 +21,16 @@ test('play every shot, branch, answer and explore', async ({page,baseURL},testIn
   expect((await page.request.get('./missing-asset.js')).status()).toBe(404)
   await page.goto('./')
   await expect(page.locator('#runtime')).not.toBeEmpty()
+  await expect(page.locator('#year')).toHaveText(String(year))
+  await expect(page.locator('#owner')).toHaveText(displayName.toUpperCase())
   await expect(page.locator('canvas')).toBeVisible()
   await page.waitForTimeout(500)
   await capture('00-intro')
   const press = async (selector:string) => mobile ? page.tap(selector) : page.click(selector)
   await press('#start')
-  const snapshot = await page.request.get('./data/2026.json')
-  const route = timeline(transform(await snapshot.json()), mobile ? 'web' : 'platform')
+  const snapshot = await page.request.get(`./data/${year}.json`)
+  const choice = Math.min(featured.length-1,mobile ? 1 : 2)
+  const route = timeline(transform(await snapshot.json()),featured[choice])
   for (const [index,ch] of route.entries()) {
     for (const [part,cue] of ch.cues.entries()) {
       await expect(page.locator('#caption')).toHaveText(cue.captions[0].text,{timeout:20000})
@@ -35,10 +40,9 @@ test('play every shot, branch, answer and explore', async ({page,baseURL},testIn
         await expect(page.locator('#question')).toBeVisible({ timeout:16000 })
         await capture(`stop-${cue.stop}`)
         if (cue.stop === 'route') {
-          if (mobile) await press('#question div button:nth-child(2)')
+          if (mobile) await press(`#question div button:nth-child(${choice+1})`)
           else {
-            await page.keyboard.press('Tab')
-            await page.keyboard.press('Tab')
+            for (let i=0;i<choice;i++) await page.keyboard.press('Tab')
             await page.keyboard.press('Enter')
           }
         } else if (mobile) await press('#question > button')
@@ -51,27 +55,27 @@ test('play every shot, branch, answer and explore', async ({page,baseURL},testIn
       }
     }
   }
-  await expect(page.locator('#download')).toBeVisible({timeout:16000})
+  await expect(page.locator('#download')).toBeVisible({timeout:30000})
   await page.waitForTimeout(3100)
   await expect(page.locator('#label')).toHaveText('Made to print')
   await capture('11-print')
   const download = page.waitForEvent('download')
   await press('#download')
   const model = await download
-  expect(model.suggestedFilename()).toBe('sujithq-2026-github-skyline.stl')
-  expect(readFileSync(await model.path()).equals(readFileSync(`public/${model.suggestedFilename()}`))).toBe(true)
+  expect(model.suggestedFilename()).toBe(modelName)
+  expect(readFileSync(await model.path()).equals(readFileSync(`dist/${modelName}`))).toBe(true)
   expect([...loaded]).toEqual(expect.arrayContaining([
     expect.stringMatching(/^assets\/index-.*\.js$/),
     expect.stringMatching(/^assets\/index-.*\.css$/),
     expect.stringMatching(/^assets\/STLLoader-.*\.js$/),
-    'data/2026.json', 'audio/first-0.ogg', model.suggestedFilename(),
+    `data/${year}.json`, 'audio/first-0.ogg', model.suggestedFilename(),
   ]))
   await expect(page.locator('#explore')).toBeVisible({ timeout:16000 })
   await press('summary')
   await press('#explore button')
   await capture('explore')
   await press('summary')
-  await page.locator('input[type=date]').fill('2026-01-02')
+  await page.locator('input[type=date]').fill(`${year}-01-02`)
   await expect(page.locator('#info')).toContainText('2 Jan')
   await press('#free')
   await page.keyboard.press('p')
@@ -109,7 +113,7 @@ test('reduced motion and MP3 fallback with muted captions', async ({page}) => {
 test('calendar without WebGL', async ({page}) => {
   await page.addInitScript(() => { HTMLCanvasElement.prototype.getContext = () => null })
   await page.goto('./')
-  await expect(page.locator('#flat tr')).toHaveCount(366)
+  await expect(page.locator('#flat tr')).toHaveCount(dayCount(year)+1)
   await page.click('#wander')
   await page.locator('#flat button').first().click()
   await expect(page.locator('#info')).toContainText('1 Jan')

@@ -1,11 +1,12 @@
 """Render the approved script, then force-align the actual PCM locally."""
 import json
+from hashlib import sha256
 import logging
 import os
 from pathlib import Path
 import re
 import subprocess
-from xml.sax.saxutils import escape
+from settings import narrator, output, plan, ssml
 
 import azure.cognitiveservices.speech as speech
 from azure.identity import AzureCliCredential
@@ -14,29 +15,25 @@ import numpy as np
 import onnxruntime as ort
 
 logging.disable(logging.CRITICAL)
+if narrator["engine"] != "mai":
+    raise SystemExit("Select the mai engine or use render.py")
+if plan["approved"]:
+    raise SystemExit("The approved take is already bundled. Change render inputs before synthesizing.")
+output.mkdir(parents=True, exist_ok=True)
 cache = Path(".voice")
 model = ort.InferenceSession(str(cache / "align.onnx"), providers=["CPUExecutionProvider"])
 vocab = json.loads((cache / "vocab.json").read_text())
-lexicon = {"Quintelier": "Kwin tuh leer", "sujithq": "Sujith Q", "FinOps": "Fin Ops",
-           "Copilot": "Co pilot", "myenergy": "my energy"}
 
 
-def synthesize(credential, text, path):
+def synthesize(credential, markup, path):
     endpoint = os.environ["AZURE_SPEECH_ENDPOINT"].rstrip("/")
     if not re.fullmatch(r"https://[\w-]+\.cognitiveservices\.azure\.com", endpoint):
         raise SystemExit("Invalid custom domain")
     config = speech.SpeechConfig(endpoint=endpoint, token_credential=credential)
     config.set_speech_synthesis_output_format(speech.SpeechSynthesisOutputFormat.Riff24Khz16BitMonoPcm)
     synth = speech.SpeechSynthesizer(speech_config=config, audio_config=None)
-    body = escape(text)
-    for word, alias in lexicon.items():
-        body = body.replace(word, f'<sub alias="{alias}">{word}</sub>')
-    ssml = ('<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" '
-            'xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="en-US">'
-            '<voice name="en-US-Harper:MAI-Voice-2.1"><mstts:express-as style="narrator">'
-            f'{body}</mstts:express-as></voice></speak>')
     try:
-        result = synth.speak_ssml_async(ssml).get()
+        result = synth.speak_ssml_async(markup).get()
     except (RuntimeError, ClientAuthenticationError) as exc:
         raise SystemExit(f"Speech request failed: {type(exc).__name__}") from None
     if result.reason != speech.ResultReason.SynthesizingAudioCompleted:
@@ -89,24 +86,21 @@ def align(path, text):
 
 timing = {}
 with AzureCliCredential() as credential:
-    for section in Path("story/script.md").read_text(encoding="utf8").split("\n## ")[1:]:
-        heading, body = section.strip().split("\n", 1)
-        key, title = heading.split(" | ")
+    for key, section in plan["sections"].items():
         lines = []
-        for i, text in enumerate(body.split("\n\n")):
+        for i, text in enumerate(section["lines"]):
             name = f"{key}-{i}"
-            wave = cache / f"{name}.wav"
-            script = cache / f"{name}.txt"
-            if not wave.exists() or not script.exists() or script.read_text(encoding="utf8") != text:
-                synthesize(credential, text, wave)
-                script.write_text(text, encoding="utf8")
+            markup = ssml([text])
+            wave = cache / (sha256(markup.encode()).hexdigest() + ".wav")
+            if not wave.exists():
+                synthesize(credential, markup, wave)
             line = align(wave, text)
             print(name, line["duration"], len(line["words"]), flush=True)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wave), "-af",
                             "loudnorm=I=-19:TP=-2:LRA=9", "-ar", "24000", "-b:a", "96k",
-                            f"public/audio/{name}.mp3", "-af", "loudnorm=I=-19:TP=-2:LRA=9",
+                            str(output / f"{name}.mp3"), "-af", "loudnorm=I=-19:TP=-2:LRA=9",
                             "-ar", "48000", "-c:a", "libopus", "-b:a", "64k",
-                            f"public/audio/{name}.ogg"], check=True)
+                            str(output / f"{name}.ogg")], check=True)
             lines.append({"file": f"{name}.mp3", **line})
-        timing[key] = {"title": title, "lines": lines}
-Path("story/timing.json").write_text(json.dumps(timing, indent=2) + "\n", encoding="utf8")
+        timing[key] = {"title": section["title"], "lines": lines}
+(output / "timing.json").write_text(json.dumps(timing, indent=2) + "\n", encoding="utf8")

@@ -5,7 +5,7 @@ import os
 import re
 import subprocess
 from pathlib import Path
-from xml.sax.saxutils import escape
+from settings import narrator, plan, ssml, voice as selected
 
 import requests
 from azure.core.exceptions import ClientAuthenticationError
@@ -23,16 +23,11 @@ if not re.fullmatch(r"/subscriptions/[\da-f-]+/resourceGroups/[^/]+/providers/"
                     r"Microsoft\.CognitiveServices/accounts/[\w-]+", resource, re.I):
     raise SystemExit("Expected a full Speech account resource ID")
 
-opening = Path("story/script.md").read_text(encoding="utf8").split("\n## ")[1]
-lines = opening.split("\n", 1)[1].strip().split("\n\n")
-text = '<break time="1000ms"/>'.join(map(escape, lines)) if args.audition else escape(lines[0].split(". ")[0] + ".")
-voices = ["en-US-Harper", "en-US-Sage", "en-GB-Harry"]
+lines = plan["sections"]["first"]["lines"]
+voices = list(dict.fromkeys([selected, *narrator["auditions"]]))
 with AzureCliCredential() as credential:
     for voice in voices if args.audition else voices[:1]:
-        ssml = (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" '
-                f'xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="{voice[:5]}">'
-                f'<voice name="{voice}:MAI-Voice-2.1"><mstts:express-as style="narrator">'
-                f'{text}</mstts:express-as></voice></speak>')
+        markup = ssml(lines if args.audition else [lines[0].split(". ")[0] + "."], voice)
         try:
             token = credential.get_token("https://cognitiveservices.azure.com/.default")
         except ClientAuthenticationError:
@@ -43,7 +38,7 @@ with AzureCliCredential() as credential:
                 "Content-Type": "application/ssml+xml",
                 "X-Microsoft-OutputFormat": "audio-24khz-96kbitrate-mono-mp3",
                 "User-Agent": "SkylineVoiceReview",
-            }, data=ssml.encode(), allow_redirects=False, timeout=60)
+            }, data=markup.encode(), allow_redirects=False, timeout=60)
         except requests.RequestException as exc:
             raise SystemExit(f"Speech transport failed: {type(exc).__name__}") from None
         if response.status_code != 200:
@@ -57,5 +52,7 @@ with AzureCliCredential() as credential:
         if result.returncode or result.stdout.strip() != b"mp3":
             raise SystemExit(f"{voice}: expected MP3 audio")
         if args.audition:
-            Path(f"docs/voice-audition/{voice}.mp3").write_bytes(response.content)
+            folder = Path(".voice/auditions") / plan["key"]
+            folder.mkdir(parents=True, exist_ok=True)
+            (folder / f"{voice}.mp3").write_bytes(response.content)
         print(f"{voice}: validated MP3 ({len(response.content)} bytes)")
