@@ -1,12 +1,12 @@
 # Skyline 2026 — The City of Commits
 
-[Play Skyline 2026](https://quintelier.dev/gh-2026-overview/) · [Download the printable skyline](https://quintelier.dev/gh-2026-overview/sujithq-2026-github-skyline.stl)
+[Play Skyline 2026](https://gh-2026-overview.quintelier.dev/) · [Download the printable skyline](https://gh-2026-overview.quintelier.dev/sujithq-2026-github-skyline.stl)
 
 A 3:32 interactive film of [Sujith Quintelier's](https://github.com/sujithq) GitHub year, plus time spent at three decisions. [Watch the Harper cold open with sound](docs/cold-open.mp4).
 
 Voice auditions (same script, no score): [Harper](docs/voice-audition/en-US-Harper.mp3) · [Sage](docs/voice-audition/en-US-Sage.mp3) · [Harry](docs/voice-audition/en-GB-Harry.mp3) · [Kokoro Heart](docs/voice-audition/kokoro-af-heart.mp3).
 
-Use Node 24. Run `npm ci` then `npm start` and open the printed URL, including `/gh-2026-overview/`. The build is static and self-contained. WebGL 2 renders the towers; browsers without it get a heatmap and table. Audio only starts on interaction.
+Use Node 24. Run `npm ci` then `npm start` and open the printed URL. The build is static and self-contained. WebGL 2 renders the towers; browsers without it get a heatmap and table. Audio only starts on interaction.
 
 Choose a first district, guess the busiest month and find the longest streak. Tab to an answer or Skip, then press Enter. Space/P pauses, M mutes and shows captions, C toggles captions, arrows change chapters, ? opens chapters and controls, E explores. Drag to orbit, pinch or scroll to zoom, and select a roof for public activity. Expand the legend to filter districts.
 
@@ -54,6 +54,8 @@ Measured the [2024 reference](https://github.com/sujithq/sujithq/blob/master/suj
 
 ## GitHub Pages
 
-GitHub Actions publishes the film under `/gh-2026-overview/` on the account's custom domain. PR checks use the offline fixture. On main, Pages builds fetch the calendar with the workflow token, run tests and build the site. The schedule refreshes at 05:23 UTC each December night through 1 January 2027. Later scheduled runs skip publication. Only the final freeze job needs contents write access: it creates `fixtures/2026.final.json` once on main without overwriting an existing file. If branch protection blocks it, review the `final-calendar` artifact and add it under that name through the normal review process. Subsequent builds require the frozen snapshot and never silently refetch the year.
+GitHub Actions publishes the film at the root of `gh-2026-overview.quintelier.dev`. Relative asset URLs also support hosting the same build under `/gh-2026-overview/`. `npm run review` checks both locations without an SPA fallback.
+
+PR checks use the offline fixture. On main, Pages builds fetch the calendar with the workflow token, run tests and build the site. The schedule refreshes at 05:23 UTC each December night through 1 January 2027. Later scheduled runs skip publication. Only the final freeze job needs contents write access: it creates `fixtures/2026.final.json` once on main without overwriting an existing file. If branch protection blocks it, review the `final-calendar` artifact and add it under that name through the normal review process. Subsequent builds require the frozen snapshot and never silently refetch the year.
 
 Inspired by Jan Helin's [A Very Fusion Christmas](https://github.com/jfhelin/a-very-fusion-christmas), especially the rhythm of camera landings and interactive pauses. See [notices](NOTICES.md).

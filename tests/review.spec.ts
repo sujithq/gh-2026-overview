@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs'
 import { timeline } from '../story/timeline'
 import { transform } from '../src/data'
 
-test('play every shot, branch, answer and explore', async ({page},testInfo) => {
+test('play every shot, branch, answer and explore', async ({page,baseURL},testInfo) => {
   const mobile = testInfo.project.name === 'mobile'
   const errors: string[] = []
   page.on('pageerror', e => errors.push(e.message))
@@ -12,6 +12,11 @@ test('play every shot, branch, answer and explore', async ({page},testInfo) => {
     await expect(page.locator('#error')).toBeHidden()
     await page.screenshot({ path:testInfo.outputPath(`${name}.png`), animations:'disabled' })
   }
+  const loaded = new Set<string>()
+  page.on('response', response => {
+    if (response.ok() && response.url().startsWith(baseURL!)) loaded.add(response.url().slice(baseURL!.length))
+  })
+  expect((await page.request.get('./missing-asset.js')).status()).toBe(404)
   await page.goto('./')
   await expect(page.locator('#runtime')).not.toBeEmpty()
   await expect(page.locator('canvas')).toBeVisible()
@@ -55,6 +60,12 @@ test('play every shot, branch, answer and explore', async ({page},testInfo) => {
   const model = await download
   expect(model.suggestedFilename()).toBe('sujithq-2026-github-skyline.stl')
   expect(readFileSync(await model.path()).equals(readFileSync(`public/${model.suggestedFilename()}`))).toBe(true)
+  expect([...loaded]).toEqual(expect.arrayContaining([
+    expect.stringMatching(/^assets\/index-.*\.js$/),
+    expect.stringMatching(/^assets\/index-.*\.css$/),
+    expect.stringMatching(/^assets\/STLLoader-.*\.js$/),
+    'data/2026.json', 'audio/first-0.ogg', model.suggestedFilename(),
+  ]))
   await expect(page.locator('#explore')).toBeVisible({ timeout:16000 })
   await press('summary')
   await press('#explore button')

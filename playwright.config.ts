@@ -1,17 +1,22 @@
 import { defineConfig } from '@playwright/test'
+
+const root = 'http://127.0.0.1:4186/'
+const nested = 'http://127.0.0.1:4187/gh-2026-overview/'
+
 export default defineConfig({
   testMatch: '**/review.spec.ts',
   timeout: 320000,
   workers: 1,
   use: {
-    baseURL: 'http://127.0.0.1:4186/gh-2026-overview/',
     channel: process.env.EDGE ? 'msedge' : undefined,
     launchOptions: { args:['--enable-unsafe-swiftshader'] },
   },
-  webServer: { command:'npm run build && vite preview --host 127.0.0.1 --port 4186 --strictPort',
-    url:'http://127.0.0.1:4186/gh-2026-overview/' },
+  webServer: [root, nested].map(url => {
+    const { port, pathname } = new URL(url)
+    return { command:`vite preview --host 127.0.0.1 --port ${port} --base ${pathname} --strictPort`, url }
+  }),
   projects: [
-    { name:'desktop', use:{ viewport:{width:1366,height:768} } },
-    { name:'mobile', use:{ viewport:{width:390,height:844}, hasTouch:true, isMobile:true } },
+    { name:'desktop', use:{ baseURL:root, viewport:{width:1366,height:768} } },
+    { name:'mobile', use:{ baseURL:nested, viewport:{width:390,height:844}, hasTouch:true, isMobile:true } },
   ],
 })

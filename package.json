@@ -12,7 +12,7 @@
     "start": "npm run stl && vite",
     "build": "tsc --noEmit && npm run stl && vite build",
     "test": "vitest run tests/film.test.ts tests/stl.test.ts",
-    "review": "playwright test"
+    "review": "npm run build && playwright test"
   },
   "dependencies": {
     "three": "^0.180.0"

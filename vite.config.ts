@@ -1,3 +1,3 @@
 import { defineConfig } from 'vite'
 
-export default defineConfig({ base: '/gh-2026-overview/' })
+export default defineConfig({ base: './', appType: 'mpa' })
