@@ -44,8 +44,9 @@ export function plan(settings: Config) {
   }
   const script = personal ? master : JSON.stringify(sections)
   const {engine,voice,locale,style,pronunciations,kokoroVoice} = narrator
-  const key = digest({username,year,script,engine,voice,locale,style,pronunciations,
-    kokoroVoice:engine==='kokoro' ? kokoroVoice : undefined})
+  const key = digest(engine === 'mai'
+    ? {username,year,script,engine,voice,locale,style,pronunciations}
+    : {username,year,script,engine,kokoroVoice,locale,pronunciations})
   return {sections,narrator,key,output:`recordings/${key}`,approved:key===approved.recording}
 }
 

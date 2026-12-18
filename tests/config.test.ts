@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest'
 import { checkedSnapshot } from '../scripts/calendar'
-import { config, dayCount, validate } from '../scripts/config'
+import { dayCount, validate } from '../scripts/config'
 import { plan } from '../scripts/narration'
 import { schedule } from '../scripts/schedule'
 import { skyline } from '../scripts/stl'
@@ -8,7 +8,11 @@ import { transform, type Sample } from '../src/data'
 import { timeline } from '../story/timeline'
 
 const alternate = validate({
-  ...config,username:'abcdefghijklmnopqrstuvwxyz-0123456789-x',year:2028,displayName:'Alex & Friends',
+  username:'abcdefghijklmnopqrstuvwxyz-0123456789-x',year:2028,displayName:'Alex & Friends',
+  narrator:{
+    engine:'mai',voice:'Harper',locale:'en-US',style:'narrator',
+    kokoroVoice:'af_heart',pronunciations:{},auditions:[],
+  },
   districts:[
     {id:'other',name:'Unmapped',color:'#777777',repos:[]},
     {id:'ocean',name:'Sea',color:'#4488ff',repos:['wave']},
@@ -57,6 +61,16 @@ it('keys alternate recordings by identity, voice, style and dictionary, not arra
     expect(plan({...alternate,narrator:{...alternate.narrator,...patch}}).key).not.toBe(take.key)
   }
   expect(plan({...alternate,username:'another'}).key).not.toBe(take.key)
+  expect(plan({...alternate,narrator:{...alternate.narrator,kokoroVoice:'bf_emma'}}).key).toBe(take.key)
+})
+
+it('keeps Kokoro takes across MAI edits but invalidates active speech changes',()=>{
+  const narrator = {...alternate.narrator,engine:'kokoro' as const}
+  const key = plan({...alternate,narrator}).key
+  expect(plan({...alternate,narrator:{...narrator,voice:'Amelia',style:'audiobook'}}).key).toBe(key)
+  for (const patch of [{kokoroVoice:'bf_emma'},{locale:'en-GB'},{pronunciations:{sky:'skye'}}]) {
+    expect(plan({...alternate,narrator:{...narrator,...patch}}).key).not.toBe(key)
+  }
 })
 
 it('handles empty and one-day activity with a Sunday start or a 54th column',async ()=>{

@@ -20,7 +20,7 @@ Edit only **`skyline.config.json`**. Run commands from the repo root with Node 2
 4. Choose `narrator.engine`: `kokoro` for local English synthesis or `mai` for billable Azure synthesis. Follow the corresponding commands below. For another identity or changed districts the tools automatically select a neutral English script, with your district names on screen and no personal claims from the original cut. To inspect the render plan locally, run `node scripts/narration.ts --plan`. The speech tools consume this same validated plan.
 5. Run `npm test`, `npm run build`, then `npm start`. For distribution, commit the matching `recordings/<fingerprint>/` (timing and both audio formats) and reviewed fixture alongside the JSON. CI does not synthesize. Only `dist/` is for static hosting.
 
-Missing or mismatched data or recordings stop the build. The approved profile and take fingerprints in `story/approved.json` identify the supplied source material; don't edit them to bypass a mismatch. A change to identity, script, engine, selected voice, locale, style or dictionary can require a fresh render. District order does not change featured IDs. `npm run stl` needs only the calendar, not the voice.
+Missing or mismatched data or recordings stop the build. The approved profile and take fingerprints in `story/approved.json` identify the supplied source material; don't edit them to bypass a mismatch. Identity, script, engine, locale and pronunciation changes can require a fresh render. MAI uses `voice` and `style`; Kokoro uses `kokoroVoice`. Changing the inactive engine's settings does not invalidate a take. District order does not change featured IDs. `npm run stl` needs only the calendar, not the voice.
 
 ## Calendar
 
