@@ -57,7 +57,7 @@ function run(city: City) {
     flat.append(grid,table)
   }
   el('date').textContent = `Data as of ${city.asOf}`
-  el('runtime').textContent = `${Math.floor(duration/60)} MIN ${String(Math.floor(duration%60)).padStart(2,'0')} SEC   /   INTERACTIVE FILM   /   SOUND ON`
+  el('runtime').textContent = `${Math.floor(duration/60)} MIN ${String(Math.round(duration%60)).padStart(2,'0')} SEC   /   INTERACTIVE FILM   /   SOUND ON`
   const overview = chapters[1].cues[0].shot
   view?.show(overview,mode,true)
   function controls() {

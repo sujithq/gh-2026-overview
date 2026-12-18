@@ -30,6 +30,7 @@ button:hover, button:focus-visible { background:#294562; outline:2px solid #f8de
 #runtime { display:block; margin-top:22px; font-size:.66rem; white-space:pre }
 #title { top:13vh; left:5vw; max-width:90vw; text-shadow:0 2px 10px #020815; pointer-events:none }
 #detail { color:#f4f6ff; overflow-wrap:anywhere }
+body[data-mode=film]::after { content:""; position:fixed; inset:0; background:radial-gradient(ellipse 53% 42% at 8% 12%,#061024db,transparent); pointer-events:none }
 nav { bottom:max(3vh,env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%); background:#071124ed; border:1px solid #bbccee40; border-radius:28px; padding:5px 10px; display:flex; align-items:center }
 nav button { padding:9px 13px; background:transparent; border:0; margin:0; white-space:nowrap }
 button[aria-pressed=true],summary { color:var(--gold) }

@@ -117,12 +117,14 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
     } else if (near) {
       target.copy(xyz[focus[Math.floor(focus.length/2)]])
       target.y *= .72
-      eye.copy(target).add(new T.Vector3(6,10,portrait ? 12 : 8))
+      const block = focus.length > 1
+      eye.copy(target).add(block ? new T.Vector3(4,14,6) : new T.Vector3(6,10,portrait ? 12 : 8))
     } else {
       target.set(0,1.7,0)
       if (start) target.set(portrait ? 4 : -6,portrait ? 4 : 2,portrait ? -1 : 7)
       const angle = portrait ? 1.36 : (start ? .86 : .45)
-      const distance = start ? (portrait ? 36 : 31) : Math.max(29, portrait ? 55 : 80/camera.aspect)
+      const distance = start ? (portrait ? 36 : 31) :
+        portrait ? Math.max(69, 31/camera.aspect) : Math.max(38, 80/camera.aspect)
       eye.set(Math.sin(angle), portrait ? .69 : .49, Math.cos(angle)).multiplyScalar(distance).add(target)
     }
     progress = cut || reduced.matches ? 1 : 0
