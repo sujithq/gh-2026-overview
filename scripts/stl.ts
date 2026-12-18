@@ -1,5 +1,4 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { isMainThread } from 'node:worker_threads'
 import Module from 'manifold-3d'
 import { Vector3 } from 'three'
 import { type City, transform } from '../src/data.ts'
@@ -51,11 +50,12 @@ export async function skyline(city: City) {
   return bytes
 }
 
-if (isMainThread && import.meta.main) {
+if (import.meta.main) {
   const file = 'public/data/2026.json'
   if (!existsSync(file)) {
     mkdirSync('public/data', { recursive:true })
-    copyFileSync('fixtures/2026.sample.json',file)
+    const frozen = 'fixtures/2026.final.json'
+    copyFileSync(existsSync(frozen) ? frozen : 'fixtures/2026.sample.json',file)
   }
   const bytes = await skyline(transform(JSON.parse(readFileSync(file,'utf8'))))
   mkdirSync('dist',{recursive:true})

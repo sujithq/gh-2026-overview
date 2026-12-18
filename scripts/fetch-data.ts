@@ -1,10 +1,16 @@
 import { execFileSync } from 'node:child_process'
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs'
 
-const token = process.env.GH_TOKEN || execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim()
 const from = '2026-01-01T00:00:00Z'
 const to = '2026-12-31T23:59:59Z'
 const asOf = new Date().toISOString().slice(0, 10)
+mkdirSync('public/data', { recursive: true })
+if (existsSync('fixtures/2026.final.json')) {
+  copyFileSync('fixtures/2026.final.json','public/data/2026.json')
+  process.exit(0)
+}
+if (asOf > '2027-01-01') throw Error('Refresh closed. Restore the frozen 2026 snapshot.')
+const token = process.env.GH_TOKEN || execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim()
 type Entry = { occurredAt: string; commitCount?: number }
 type Bucket = {
   repository: { nameWithOwner: string; visibility: string }
@@ -25,7 +31,7 @@ async function read(start: string, end: string, fields: string): Promise<Collect
   })
   if (!response.ok) throw Error(`GitHub returned ${response.status}`)
   const result = await response.json()
-  if (result.errors || !result.data?.user) throw Error(`GitHub GraphQL: ${result.errors?.[0]?.message ?? 'missing user'}`)
+  if (result.errors || !result.data?.user) throw Error('GitHub GraphQL failed to return complete contribution data')
   return result.data.user.contributionsCollection
 }
 const { contributionCalendar } = await read(from, to,
@@ -71,5 +77,4 @@ async function collect(start: number, end: number): Promise<void> {
   }
 }
 await collect(Date.parse(from), Date.parse(to))
-mkdirSync('public/data', { recursive: true })
 writeFileSync('public/data/2026.json', JSON.stringify({ asOf, days }, null, 2) + '\n')
