@@ -1,0 +1,3121 @@
+{
+  "asOf": "2026-12-18",
+  "days": [
+    {
+      "date": "2026-01-01",
+      "count": 70,
+      "repos": {
+        "myenergy": 70
+      }
+    },
+    {
+      "date": "2026-01-02",
+      "count": 76,
+      "repos": {
+        "myenergy": 76
+      }
+    },
+    {
+      "date": "2026-01-03",
+      "count": 75,
+      "repos": {
+        "myenergy": 75
+      }
+    },
+    {
+      "date": "2026-01-04",
+      "count": 72,
+      "repos": {
+        "myenergy": 72
+      }
+    },
+    {
+      "date": "2026-01-05",
+      "count": 70,
+      "repos": {
+        "myenergy": 70
+      }
+    },
+    {
+      "date": "2026-01-06",
+      "count": 76,
+      "repos": {
+        "myenergy": 76
+      }
+    },
+    {
+      "date": "2026-01-07",
+      "count": 72,
+      "repos": {
+        "myenergy": 72
+      }
+    },
+    {
+      "date": "2026-01-08",
+      "count": 74,
+      "repos": {
+        "myenergy": 74
+      }
+    },
+    {
+      "date": "2026-01-09",
+      "count": 69,
+      "repos": {
+        "myenergy": 69
+      }
+    },
+    {
+      "date": "2026-01-10",
+      "count": 59,
+      "repos": {
+        "myenergy": 59
+      }
+    },
+    {
+      "date": "2026-01-11",
+      "count": 65,
+      "repos": {
+        "myenergy": 65
+      }
+    },
+    {
+      "date": "2026-01-12",
+      "count": 72,
+      "repos": {
+        "myenergy": 72
+      }
+    },
+    {
+      "date": "2026-01-13",
+      "count": 75,
+      "repos": {
+        "myenergy": 75
+      }
+    },
+    {
+      "date": "2026-01-14",
+      "count": 67,
+      "repos": {
+        "myenergy": 67
+      }
+    },
+    {
+      "date": "2026-01-15",
+      "count": 74,
+      "repos": {
+        "myenergy": 74
+      }
+    },
+    {
+      "date": "2026-01-16",
+      "count": 77,
+      "repos": {
+        "myenergy": 77
+      }
+    },
+    {
+      "date": "2026-01-17",
+      "count": 77,
+      "repos": {
+        "myenergy": 77
+      }
+    },
+    {
+      "date": "2026-01-18",
+      "count": 75,
+      "repos": {
+        "myenergy": 75
+      }
+    },
+    {
+      "date": "2026-01-19",
+      "count": 75,
+      "repos": {
+        "myenergy": 74
+      }
+    },
+    {
+      "date": "2026-01-20",
+      "count": 72,
+      "repos": {
+        "myenergy": 72
+      }
+    },
+    {
+      "date": "2026-01-21",
+      "count": 75,
+      "repos": {
+        "myenergy": 75
+      }
+    },
+    {
+      "date": "2026-01-22",
+      "count": 74,
+      "repos": {
+        "myenergy": 74
+      }
+    },
+    {
+      "date": "2026-01-23",
+      "count": 76,
+      "repos": {
+        "myenergy": 76
+      }
+    },
+    {
+      "date": "2026-01-24",
+      "count": 77,
+      "repos": {
+        "myenergy": 77
+      }
+    },
+    {
+      "date": "2026-01-25",
+      "count": 74,
+      "repos": {
+        "myenergy": 74
+      }
+    },
+    {
+      "date": "2026-01-26",
+      "count": 71,
+      "repos": {
+        "myenergy": 71
+      }
+    },
+    {
+      "date": "2026-01-27",
+      "count": 72,
+      "repos": {
+        "myenergy": 72
+      }
+    },
+    {
+      "date": "2026-01-28",
+      "count": 73,
+      "repos": {
+        "myenergy": 73
+      }
+    },
+    {
+      "date": "2026-01-29",
+      "count": 76,
+      "repos": {
+        "myenergy": 71,
+        "sujithq": 5
+      }
+    },
+    {
+      "date": "2026-01-30",
+      "count": 69,
+      "repos": {
+        "myenergy": 69
+      }
+    },
+    {
+      "date": "2026-01-31",
+      "count": 74,
+      "repos": {
+        "myenergy": 74
+      }
+    },
+    {
+      "date": "2026-02-01",
+      "count": 72,
+      "repos": {
+        "myenergy": 72
+      }
+    },
+    {
+      "date": "2026-02-02",
+      "count": 56,
+      "repos": {
+        "myenergy": 56
+      }
+    },
+    {
+      "date": "2026-02-03",
+      "count": 77,
+      "repos": {
+        "myenergy": 59,
+        "sujithq.github.io": 18
+      }
+    },
+    {
+      "date": "2026-02-04",
+      "count": 83,
+      "repos": {
+        "myenergy": 56,
+        "sujithq.github.io": 27
+      }
+    },
+    {
+      "date": "2026-02-05",
+      "count": 81,
+      "repos": {
+        "myenergy": 53,
+        "sujithq.github.io": 28
+      }
+    },
+    {
+      "date": "2026-02-06",
+      "count": 89,
+      "repos": {
+        "myenergy": 53,
+        "sujithq.github.io": 36
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "count": 88,
+      "repos": {
+        "myenergy": 68,
+        "sujithq.github.io": 20
+      }
+    },
+    {
+      "date": "2026-02-08",
+      "count": 28,
+      "repos": {
+        "myenergy": 28
+      }
+    },
+    {
+      "date": "2026-02-09",
+      "count": 36,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 15
+      }
+    },
+    {
+      "date": "2026-02-10",
+      "count": 41,
+      "repos": {
+        "myenergy": 17,
+        "sujithq.github.io": 24
+      }
+    },
+    {
+      "date": "2026-02-11",
+      "count": 44,
+      "repos": {
+        "myenergy": 22,
+        "sujithq.github.io": 22
+      }
+    },
+    {
+      "date": "2026-02-12",
+      "count": 54,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 33
+      }
+    },
+    {
+      "date": "2026-02-13",
+      "count": 68,
+      "repos": {
+        "myenergy": 25,
+        "sujithq.github.io": 43
+      }
+    },
+    {
+      "date": "2026-02-14",
+      "count": 59,
+      "repos": {
+        "myenergy": 28,
+        "sujithq.github.io": 31
+      }
+    },
+    {
+      "date": "2026-02-15",
+      "count": 69,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 39
+      }
+    },
+    {
+      "date": "2026-02-16",
+      "count": 59,
+      "repos": {
+        "myenergy": 22,
+        "sujithq.github.io": 34,
+        "sujithq": 3
+      }
+    },
+    {
+      "date": "2026-02-17",
+      "count": 56,
+      "repos": {
+        "myenergy": 25,
+        "sujithq.github.io": 31
+      }
+    },
+    {
+      "date": "2026-02-18",
+      "count": 48,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 25
+      }
+    },
+    {
+      "date": "2026-02-19",
+      "count": 56,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 30,
+        "sujithq": 3
+      }
+    },
+    {
+      "date": "2026-02-20",
+      "count": 57,
+      "repos": {
+        "myenergy": 27,
+        "sujithq.github.io": 30
+      }
+    },
+    {
+      "date": "2026-02-21",
+      "count": 58,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 29
+      }
+    },
+    {
+      "date": "2026-02-22",
+      "count": 58,
+      "repos": {
+        "myenergy": 28,
+        "sujithq.github.io": 29
+      }
+    },
+    {
+      "date": "2026-02-23",
+      "count": 57,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 34
+      }
+    },
+    {
+      "date": "2026-02-24",
+      "count": 46,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 25
+      }
+    },
+    {
+      "date": "2026-02-25",
+      "count": 52,
+      "repos": {
+        "myenergy": 24,
+        "sujithq.github.io": 28
+      }
+    },
+    {
+      "date": "2026-02-26",
+      "count": 50,
+      "repos": {
+        "myenergy": 25,
+        "sujithq.github.io": 25
+      }
+    },
+    {
+      "date": "2026-02-27",
+      "count": 58,
+      "repos": {
+        "myenergy": 27,
+        "sujithq.github.io": 31
+      }
+    },
+    {
+      "date": "2026-02-28",
+      "count": 62,
+      "repos": {
+        "myenergy": 32,
+        "sujithq.github.io": 30
+      }
+    },
+    {
+      "date": "2026-03-01",
+      "count": 64,
+      "repos": {
+        "myenergy": 32,
+        "sujithq.github.io": 29,
+        "sujithq": 3
+      }
+    },
+    {
+      "date": "2026-03-02",
+      "count": 67,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 35,
+        "sujithq": 3
+      }
+    },
+    {
+      "date": "2026-03-03",
+      "count": 60,
+      "repos": {
+        "myenergy": 28,
+        "sujithq.github.io": 32
+      }
+    },
+    {
+      "date": "2026-03-04",
+      "count": 58,
+      "repos": {
+        "myenergy": 28,
+        "sujithq.github.io": 30
+      }
+    },
+    {
+      "date": "2026-03-05",
+      "count": 56,
+      "repos": {
+        "myenergy": 26,
+        "sujithq.github.io": 30
+      }
+    },
+    {
+      "date": "2026-03-06",
+      "count": 61,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 30,
+        "sujithq": 2
+      }
+    },
+    {
+      "date": "2026-03-07",
+      "count": 61,
+      "repos": {
+        "myenergy": 32,
+        "sujithq.github.io": 29
+      }
+    },
+    {
+      "date": "2026-03-08",
+      "count": 62,
+      "repos": {
+        "myenergy": 32,
+        "sujithq.github.io": 30
+      }
+    },
+    {
+      "date": "2026-03-09",
+      "count": 67,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 34,
+        "sujithq": 4
+      }
+    },
+    {
+      "date": "2026-03-10",
+      "count": 49,
+      "repos": {
+        "myenergy": 25,
+        "sujithq.github.io": 24
+      }
+    },
+    {
+      "date": "2026-03-11",
+      "count": 44,
+      "repos": {
+        "myenergy": 26,
+        "sujithq.github.io": 18
+      }
+    },
+    {
+      "date": "2026-03-12",
+      "count": 49,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 20
+      }
+    },
+    {
+      "date": "2026-03-13",
+      "count": 44,
+      "repos": {
+        "myenergy": 27,
+        "sujithq.github.io": 17
+      }
+    },
+    {
+      "date": "2026-03-14",
+      "count": 52,
+      "repos": {
+        "myenergy": 32,
+        "sujithq.github.io": 19
+      }
+    },
+    {
+      "date": "2026-03-15",
+      "count": 48,
+      "repos": {
+        "myenergy": 31,
+        "sujithq.github.io": 17
+      }
+    },
+    {
+      "date": "2026-03-16",
+      "count": 33,
+      "repos": {
+        "myenergy": 20,
+        "sujithq.github.io": 13
+      }
+    },
+    {
+      "date": "2026-03-17",
+      "count": 49,
+      "repos": {
+        "myenergy": 22,
+        "sujithq.github.io": 13,
+        "updates": 13
+      }
+    },
+    {
+      "date": "2026-03-18",
+      "count": 46,
+      "repos": {
+        "myenergy": 22,
+        "sujithq.github.io": 13,
+        "updates": 11
+      }
+    },
+    {
+      "date": "2026-03-19",
+      "count": 55,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 23,
+        "updates": 3
+      }
+    },
+    {
+      "date": "2026-03-20",
+      "count": 58,
+      "repos": {
+        "myenergy": 30,
+        "sujithq.github.io": 16,
+        "updates": 12
+      }
+    },
+    {
+      "date": "2026-03-21",
+      "count": 58,
+      "repos": {
+        "myenergy": 34,
+        "sujithq.github.io": 19,
+        "updates": 4
+      }
+    },
+    {
+      "date": "2026-03-22",
+      "count": 54,
+      "repos": {
+        "myenergy": 33,
+        "sujithq.github.io": 18,
+        "agents": 2
+      }
+    },
+    {
+      "date": "2026-03-23",
+      "count": 40,
+      "repos": {
+        "myenergy": 24,
+        "sujithq.github.io": 16
+      }
+    },
+    {
+      "date": "2026-03-24",
+      "count": 43,
+      "repos": {
+        "myenergy": 24,
+        "sujithq.github.io": 18,
+        "spring-projects/spring-petclinic": 1
+      }
+    },
+    {
+      "date": "2026-03-25",
+      "count": 36,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 13
+      }
+    },
+    {
+      "date": "2026-03-26",
+      "count": 34,
+      "repos": {
+        "myenergy": 20,
+        "sujithq.github.io": 14
+      }
+    },
+    {
+      "date": "2026-03-27",
+      "count": 42,
+      "repos": {
+        "myenergy": 28,
+        "sujithq.github.io": 13,
+        "andrediasbr/github-certification-ranking": 1
+      }
+    },
+    {
+      "date": "2026-03-28",
+      "count": 52,
+      "repos": {
+        "myenergy": 34,
+        "sujithq.github.io": 18
+      }
+    },
+    {
+      "date": "2026-03-29",
+      "count": 46,
+      "repos": {
+        "myenergy": 28,
+        "sujithq.github.io": 18
+      }
+    },
+    {
+      "date": "2026-03-30",
+      "count": 33,
+      "repos": {
+        "myenergy": 20,
+        "sujithq.github.io": 13
+      }
+    },
+    {
+      "date": "2026-03-31",
+      "count": 38,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 15,
+        "sujithq": 2
+      }
+    },
+    {
+      "date": "2026-04-01",
+      "count": 36,
+      "repos": {
+        "myenergy": 22,
+        "sujithq.github.io": 14
+      }
+    },
+    {
+      "date": "2026-04-02",
+      "count": 46,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 16,
+        "sujithq": 7
+      }
+    },
+    {
+      "date": "2026-04-03",
+      "count": 55,
+      "repos": {
+        "myenergy": 27,
+        "sujithq.github.io": 22,
+        "sujithq": 4,
+        "tf-draw.io-agent": 1
+      }
+    },
+    {
+      "date": "2026-04-04",
+      "count": 47,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 18
+      }
+    },
+    {
+      "date": "2026-04-05",
+      "count": 50,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 17,
+        "sujithq": 4
+      }
+    },
+    {
+      "date": "2026-04-06",
+      "count": 37,
+      "repos": {
+        "myenergy": 24,
+        "sujithq.github.io": 11,
+        "andrediasbr/github-certification-ranking": 2
+      }
+    },
+    {
+      "date": "2026-04-07",
+      "count": 35,
+      "repos": {
+        "myenergy": 18,
+        "sujithq.github.io": 16,
+        "andrediasbr/github-certification-ranking": 1
+      }
+    },
+    {
+      "date": "2026-04-08",
+      "count": 53,
+      "repos": {
+        "myenergy": 19,
+        "sujithq.github.io": 13,
+        "ms-learn": 20
+      }
+    },
+    {
+      "date": "2026-04-09",
+      "count": 55,
+      "repos": {
+        "myenergy": 17,
+        "sujithq.github.io": 13,
+        "ms-learn": 25
+      }
+    },
+    {
+      "date": "2026-04-10",
+      "count": 53,
+      "repos": {
+        "myenergy": 25,
+        "sujithq.github.io": 22,
+        "ms-learn": 6
+      }
+    },
+    {
+      "date": "2026-04-11",
+      "count": 49,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 20
+      }
+    },
+    {
+      "date": "2026-04-12",
+      "count": 86,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 46,
+        "aks-check-list-skills": 9
+      }
+    },
+    {
+      "date": "2026-04-13",
+      "count": 46,
+      "repos": {
+        "myenergy": 19,
+        "sujithq.github.io": 18,
+        "ms-learn": 5,
+        "sujithq": 4
+      }
+    },
+    {
+      "date": "2026-04-14",
+      "count": 39,
+      "repos": {
+        "myenergy": 19,
+        "sujithq.github.io": 19,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-04-15",
+      "count": 51,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 29,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-04-16",
+      "count": 62,
+      "repos": {
+        "myenergy": 18,
+        "sujithq.github.io": 38,
+        "wa-chat-viewer": 1
+      }
+    },
+    {
+      "date": "2026-04-17",
+      "count": 63,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 19,
+        "ms-learn": 1,
+        "wa-chat-viewer": 18
+      }
+    },
+    {
+      "date": "2026-04-18",
+      "count": 65,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 23,
+        "wa-chat-viewer": 12,
+        "sujithq": 1
+      }
+    },
+    {
+      "date": "2026-04-19",
+      "count": 46,
+      "repos": {
+        "myenergy": 28,
+        "sujithq.github.io": 18
+      }
+    },
+    {
+      "date": "2026-04-20",
+      "count": 40,
+      "repos": {
+        "myenergy": 20,
+        "sujithq.github.io": 15,
+        "wa-chat-viewer": 2,
+        "sujithq": 2,
+        "madebyq/chat-viewer": 1
+      }
+    },
+    {
+      "date": "2026-04-21",
+      "count": 49,
+      "repos": {
+        "myenergy": 20,
+        "sujithq.github.io": 23,
+        "ms-learn": 2,
+        "upptime": 1
+      }
+    },
+    {
+      "date": "2026-04-22",
+      "count": 30,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 6,
+        "ms-learn": 3
+      }
+    },
+    {
+      "date": "2026-04-23",
+      "count": 35,
+      "repos": {
+        "myenergy": 19,
+        "sujithq.github.io": 4,
+        "ms-learn": 1,
+        "afd-waf": 11
+      }
+    },
+    {
+      "date": "2026-04-24",
+      "count": 60,
+      "repos": {
+        "myenergy": 24,
+        "sujithq.github.io": 6,
+        "ms-learn": 3,
+        "afd-waf": 25
+      }
+    },
+    {
+      "date": "2026-04-25",
+      "count": 49,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 7,
+        "afd-waf": 13
+      }
+    },
+    {
+      "date": "2026-04-26",
+      "count": 32,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 1,
+        "afd-waf": 2
+      }
+    },
+    {
+      "date": "2026-04-27",
+      "count": 47,
+      "repos": {
+        "myenergy": 17,
+        "sujithq.github.io": 1,
+        "afd-waf": 29
+      }
+    },
+    {
+      "date": "2026-04-28",
+      "count": 72,
+      "repos": {
+        "myenergy": 17,
+        "sujithq.github.io": 31,
+        "afd-waf": 17
+      }
+    },
+    {
+      "date": "2026-04-29",
+      "count": 67,
+      "repos": {
+        "myenergy": 15,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "gh-copilot-cli-model-switcher": 49
+      }
+    },
+    {
+      "date": "2026-04-30",
+      "count": 31,
+      "repos": {
+        "myenergy": 15,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "gh-copilot-cli-model-switcher": 9,
+        "skills": 2,
+        "test-skills": 1
+      }
+    },
+    {
+      "date": "2026-05-01",
+      "count": 33,
+      "repos": {
+        "myenergy": 24,
+        "sujithq.github.io": 7,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-05-02",
+      "count": 26,
+      "repos": {
+        "myenergy": 25,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-05-03",
+      "count": 43,
+      "repos": {
+        "myenergy": 25,
+        "sujithq.github.io": 5,
+        "gh-copilot-cli-model-switcher": 10
+      }
+    },
+    {
+      "date": "2026-05-04",
+      "count": 41,
+      "repos": {
+        "myenergy": 13,
+        "sujithq.github.io": 1,
+        "gh-copilot-cli-model-switcher": 9,
+        "quarkus": 2,
+        "skills": 15
+      }
+    },
+    {
+      "date": "2026-05-05",
+      "count": 46,
+      "repos": {
+        "myenergy": 18,
+        "sujithq.github.io": 24,
+        "ms-learn": 1,
+        "madebyq/chat-viewer": 3
+      }
+    },
+    {
+      "date": "2026-05-06",
+      "count": 42,
+      "repos": {
+        "myenergy": 16,
+        "sujithq.github.io": 20,
+        "ms-learn": 3
+      }
+    },
+    {
+      "date": "2026-05-07",
+      "count": 23,
+      "repos": {
+        "myenergy": 16,
+        "sujithq.github.io": 3,
+        "ms-learn": 1,
+        "usage-monitor": 1
+      }
+    },
+    {
+      "date": "2026-05-08",
+      "count": 31,
+      "repos": {
+        "myenergy": 14,
+        "sujithq.github.io": 15,
+        "ms-learn": 1,
+        "quarkus": 1
+      }
+    },
+    {
+      "date": "2026-05-09",
+      "count": 43,
+      "repos": {
+        "myenergy": 27,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "wa-chat-viewer": 3,
+        "updates": 7,
+        "madebyq/chat-viewer": 2
+      }
+    },
+    {
+      "date": "2026-05-10",
+      "count": 35,
+      "repos": {
+        "myenergy": 26,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "gh-copilot-cli-model-switcher": 7
+      }
+    },
+    {
+      "date": "2026-05-11",
+      "count": 17,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1,
+        "ms-learn": 4
+      }
+    },
+    {
+      "date": "2026-05-12",
+      "count": 51,
+      "repos": {
+        "myenergy": 13,
+        "sujithq.github.io": 3,
+        "ms-learn": 1,
+        "quarkus": 14,
+        "image-mcp-server": 18
+      }
+    },
+    {
+      "date": "2026-05-13",
+      "count": 33,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 2,
+        "ms-learn": 1,
+        "skills": 9,
+        "image-generator-test": 7
+      }
+    },
+    {
+      "date": "2026-05-14",
+      "count": 29,
+      "repos": {
+        "myenergy": 16,
+        "sujithq.github.io": 12,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-05-15",
+      "count": 20,
+      "repos": {
+        "myenergy": 18,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-05-16",
+      "count": 26,
+      "repos": {
+        "myenergy": 24,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-05-17",
+      "count": 25,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-05-18",
+      "count": 18,
+      "repos": {
+        "myenergy": 13,
+        "sujithq.github.io": 4,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-05-19",
+      "count": 13,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 2,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-05-20",
+      "count": 27,
+      "repos": {
+        "myenergy": 14,
+        "sujithq.github.io": 9,
+        "ms-learn": 1,
+        "skills": 1,
+        "sujithq": 2
+      }
+    },
+    {
+      "date": "2026-05-21",
+      "count": 47,
+      "repos": {
+        "myenergy": 11,
+        "sujithq.github.io": 7,
+        "ms-learn": 1,
+        "quarkus": 23,
+        "wa-chat-viewer": 1,
+        "upptime": 3
+      }
+    },
+    {
+      "date": "2026-05-22",
+      "count": 47,
+      "repos": {
+        "myenergy": 16,
+        "sujithq.github.io": 1,
+        "quarkus": 30
+      }
+    },
+    {
+      "date": "2026-05-23",
+      "count": 24,
+      "repos": {
+        "myenergy": 22,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-05-24",
+      "count": 24,
+      "repos": {
+        "myenergy": 22,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-05-25",
+      "count": 20,
+      "repos": {
+        "myenergy": 14,
+        "sujithq.github.io": 5
+      }
+    },
+    {
+      "date": "2026-05-26",
+      "count": 12,
+      "repos": {
+        "myenergy": 11,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-05-27",
+      "count": 15,
+      "repos": {
+        "myenergy": 14,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-05-28",
+      "count": 11,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-05-29",
+      "count": 19,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1,
+        "belfiustest": 4
+      }
+    },
+    {
+      "date": "2026-05-30",
+      "count": 33,
+      "repos": {
+        "myenergy": 20,
+        "sujithq.github.io": 10,
+        "ms-learn": 1,
+        "sujithq": 1
+      }
+    },
+    {
+      "date": "2026-05-31",
+      "count": 27,
+      "repos": {
+        "myenergy": 20,
+        "sujithq.github.io": 7
+      }
+    },
+    {
+      "date": "2026-06-01",
+      "count": 14,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 2
+      }
+    },
+    {
+      "date": "2026-06-02",
+      "count": 19,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 4,
+        "ms-learn": 1,
+        "sujithq": 1,
+        "ghcp-monitor": 2
+      }
+    },
+    {
+      "date": "2026-06-03",
+      "count": 18,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 7,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-06-04",
+      "count": 12,
+      "repos": {
+        "myenergy": 12
+      }
+    },
+    {
+      "date": "2026-06-05",
+      "count": 15,
+      "repos": {
+        "myenergy": 14,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-06-06",
+      "count": 18,
+      "repos": {
+        "myenergy": 18
+      }
+    },
+    {
+      "date": "2026-06-07",
+      "count": 19,
+      "repos": {
+        "myenergy": 19
+      }
+    },
+    {
+      "date": "2026-06-08",
+      "count": 12,
+      "repos": {
+        "myenergy": 12
+      }
+    },
+    {
+      "date": "2026-06-09",
+      "count": 19,
+      "repos": {
+        "myenergy": 12,
+        "ms-learn": 1,
+        "eba-demo-agents": 2,
+        "copilot-agent-and-mcp": 1
+      }
+    },
+    {
+      "date": "2026-06-10",
+      "count": 17,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "ghcp-monitor": 5
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "count": 15,
+      "repos": {
+        "myenergy": 11,
+        "sujithq.github.io": 2,
+        "eba-demo-agents": 2
+      }
+    },
+    {
+      "date": "2026-06-12",
+      "count": 32,
+      "repos": {
+        "myenergy": 15,
+        "sujithq.github.io": 16
+      }
+    },
+    {
+      "date": "2026-06-13",
+      "count": 24,
+      "repos": {
+        "myenergy": 19,
+        "sujithq.github.io": 4
+      }
+    },
+    {
+      "date": "2026-06-14",
+      "count": 19,
+      "repos": {
+        "myenergy": 17,
+        "sujithq.github.io": 2
+      }
+    },
+    {
+      "date": "2026-06-15",
+      "count": 14,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 1,
+        "andrediasbr/github-certification-ranking": 1,
+        "markrussinovich/polypost": 2
+      }
+    },
+    {
+      "date": "2026-06-16",
+      "count": 18,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 7,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "count": 17,
+      "repos": {
+        "myenergy": 11,
+        "sujithq.github.io": 5,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "count": 14,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-06-19",
+      "count": 17,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 5
+      }
+    },
+    {
+      "date": "2026-06-20",
+      "count": 21,
+      "repos": {
+        "myenergy": 18,
+        "sujithq.github.io": 2,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "count": 18,
+      "repos": {
+        "myenergy": 17,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-06-22",
+      "count": 16,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 4
+      }
+    },
+    {
+      "date": "2026-06-23",
+      "count": 21,
+      "repos": {
+        "myenergy": 13,
+        "sujithq.github.io": 4,
+        "vigilant-lamp": 1,
+        "github/app": 1
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "count": 21,
+      "repos": {
+        "myenergy": 14,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "cautious-octo-fortnight": 1,
+        "demo1": 1
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "count": 17,
+      "repos": {
+        "myenergy": 14,
+        "sujithq.github.io": 1,
+        "demo-weekly": 1
+      }
+    },
+    {
+      "date": "2026-06-26",
+      "count": 17,
+      "repos": {
+        "myenergy": 16,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-06-27",
+      "count": 20,
+      "repos": {
+        "myenergy": 18,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-06-28",
+      "count": 19,
+      "repos": {
+        "myenergy": 18,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-06-29",
+      "count": 20,
+      "repos": {
+        "myenergy": 13,
+        "sujithq.github.io": 5
+      }
+    },
+    {
+      "date": "2026-06-30",
+      "count": 19,
+      "repos": {
+        "myenergy": 16,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "copilot-fundamentals-training": 1
+      }
+    },
+    {
+      "date": "2026-07-01",
+      "count": 14,
+      "repos": {
+        "myenergy": 13,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-02",
+      "count": 15,
+      "repos": {
+        "myenergy": 14,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-03",
+      "count": 18,
+      "repos": {
+        "myenergy": 16,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-04",
+      "count": 24,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 1,
+        "sujithq": 2
+      }
+    },
+    {
+      "date": "2026-07-05",
+      "count": 20,
+      "repos": {
+        "myenergy": 18,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-06",
+      "count": 15,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "fictional-octo-couscous": 2
+      }
+    },
+    {
+      "date": "2026-07-07",
+      "count": 16,
+      "repos": {
+        "myenergy": 14,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-08",
+      "count": 18,
+      "repos": {
+        "myenergy": 17,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-09",
+      "count": 17,
+      "repos": {
+        "myenergy": 15,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-10",
+      "count": 17,
+      "repos": {
+        "myenergy": 15,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-11",
+      "count": 25,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-12",
+      "count": 22,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-13",
+      "count": 15,
+      "repos": {
+        "myenergy": 13,
+        "sujithq.github.io": 2,
+        "aicontribution": 1
+      }
+    },
+    {
+      "date": "2026-07-14",
+      "count": 26,
+      "repos": {
+        "myenergy": 19,
+        "sujithq.github.io": 1,
+        "sujithq": 1,
+        "aicontribution": 1,
+        "dotnet-frontend-to-backend-on-azure-container-apps": 1
+      }
+    },
+    {
+      "date": "2026-07-15",
+      "count": 21,
+      "repos": {
+        "myenergy": 19,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-16",
+      "count": 19,
+      "repos": {
+        "myenergy": 17,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-17",
+      "count": 22,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-18",
+      "count": 27,
+      "repos": {
+        "myenergy": 26,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-19",
+      "count": 25,
+      "repos": {
+        "myenergy": 24,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-20",
+      "count": 16,
+      "repos": {
+        "myenergy": 15,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-21",
+      "count": 14,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-22",
+      "count": 16,
+      "repos": {
+        "myenergy": 14,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-23",
+      "count": 16,
+      "repos": {
+        "myenergy": 15,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-24",
+      "count": 19,
+      "repos": {
+        "myenergy": 17,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-25",
+      "count": 22,
+      "repos": {
+        "myenergy": 20,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-26",
+      "count": 23,
+      "repos": {
+        "myenergy": 22,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-27",
+      "count": 17,
+      "repos": {
+        "myenergy": 15,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-28",
+      "count": 23,
+      "repos": {
+        "myenergy": 13,
+        "sujithq.github.io": 7,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-29",
+      "count": 16,
+      "repos": {
+        "myenergy": 14,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-07-30",
+      "count": 16,
+      "repos": {
+        "myenergy": 15,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-07-31",
+      "count": 13,
+      "repos": {
+        "myenergy": 11,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-01",
+      "count": 22,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-08-02",
+      "count": 23,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "count": 17,
+      "repos": {
+        "myenergy": 13,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-04",
+      "count": 15,
+      "repos": {
+        "myenergy": 13,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-05",
+      "count": 13,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-08-06",
+      "count": 10,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-07",
+      "count": 26,
+      "repos": {
+        "myenergy": 22,
+        "sujithq.github.io": 3,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-08",
+      "count": 33,
+      "repos": {
+        "myenergy": 32,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-08-09",
+      "count": 35,
+      "repos": {
+        "myenergy": 33,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-10",
+      "count": 21,
+      "repos": {
+        "myenergy": 18,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-11",
+      "count": 27,
+      "repos": {
+        "myenergy": 24,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-12",
+      "count": 26,
+      "repos": {
+        "myenergy": 22,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "rally": 2
+      }
+    },
+    {
+      "date": "2026-08-13",
+      "count": 25,
+      "repos": {
+        "myenergy": 22,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "rally": 1
+      }
+    },
+    {
+      "date": "2026-08-14",
+      "count": 26,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 1,
+        "rally": 1
+      }
+    },
+    {
+      "date": "2026-08-15",
+      "count": 47,
+      "repos": {
+        "myenergy": 30,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-08-16",
+      "count": 34,
+      "repos": {
+        "myenergy": 32,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-17",
+      "count": 34,
+      "repos": {
+        "myenergy": 29,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-08-18",
+      "count": 28,
+      "repos": {
+        "myenergy": 27,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "count": 39,
+      "repos": {
+        "myenergy": 27,
+        "sujithq.github.io": 1,
+        "mycrypto": 10
+      }
+    },
+    {
+      "date": "2026-08-20",
+      "count": 59,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 1,
+        "mycrypto": 33
+      }
+    },
+    {
+      "date": "2026-08-21",
+      "count": 24,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-08-22",
+      "count": 34,
+      "repos": {
+        "myenergy": 28,
+        "sujithq.github.io": 1,
+        "ms-learn": 4
+      }
+    },
+    {
+      "date": "2026-08-23",
+      "count": 33,
+      "repos": {
+        "myenergy": 25,
+        "sujithq.github.io": 1,
+        "mycrypto": 6
+      }
+    },
+    {
+      "date": "2026-08-24",
+      "count": 25,
+      "repos": {
+        "myenergy": 21,
+        "sujithq.github.io": 1,
+        "mycrypto": 2
+      }
+    },
+    {
+      "date": "2026-08-25",
+      "count": 28,
+      "repos": {
+        "myenergy": 23,
+        "sujithq.github.io": 1,
+        "mycrypto": 2,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-26",
+      "count": 25,
+      "repos": {
+        "myenergy": 20,
+        "sujithq.github.io": 1,
+        "mycrypto": 3
+      }
+    },
+    {
+      "date": "2026-08-27",
+      "count": 4,
+      "repos": {
+        "myenergy": 4
+      }
+    },
+    {
+      "date": "2026-08-28",
+      "count": 4,
+      "repos": {
+        "myenergy": 3,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-08-29",
+      "count": 10,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-08-30",
+      "count": 15,
+      "repos": {
+        "myenergy": 6,
+        "sujithq.github.io": 1,
+        "mycrypto": 7
+      }
+    },
+    {
+      "date": "2026-08-31",
+      "count": 6,
+      "repos": {
+        "myenergy": 5,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-09-01",
+      "count": 10,
+      "repos": {
+        "myenergy": 9
+      }
+    },
+    {
+      "date": "2026-09-02",
+      "count": 7,
+      "repos": {
+        "myenergy": 7
+      }
+    },
+    {
+      "date": "2026-09-03",
+      "count": 13,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 4,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-09-04",
+      "count": 15,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 4,
+        "rally": 1
+      }
+    },
+    {
+      "date": "2026-09-05",
+      "count": 19,
+      "repos": {
+        "myenergy": 15,
+        "sujithq.github.io": 1,
+        "flightrecorder": 2
+      }
+    },
+    {
+      "date": "2026-09-06",
+      "count": 13,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-09-07",
+      "count": 13,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 1,
+        "flightrecorder": 3
+      }
+    },
+    {
+      "date": "2026-09-08",
+      "count": 24,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 4,
+        "sujithq": 2,
+        "flightrecorder": 4,
+        "energy": 1,
+        "testghaw": 2
+      }
+    },
+    {
+      "date": "2026-09-09",
+      "count": 19,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "stradapay-agentic-demo": 6,
+        "energy": 1
+      }
+    },
+    {
+      "date": "2026-09-10",
+      "count": 21,
+      "repos": {
+        "myenergy": 11,
+        "sujithq.github.io": 4,
+        "ms-learn": 1,
+        "sujithq": 5
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "count": 21,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 9,
+        "rally": 1
+      }
+    },
+    {
+      "date": "2026-09-12",
+      "count": 27,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "ghccp": 11,
+        "flightrecorder": 3
+      }
+    },
+    {
+      "date": "2026-09-13",
+      "count": 16,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 5,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-09-14",
+      "count": 28,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 8,
+        "ghcp-monitor": 5,
+        "gh-cp-cost-compass": 2
+      }
+    },
+    {
+      "date": "2026-09-15",
+      "count": 18,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 1,
+        "gh-cost-compass": 2,
+        "ms-learn": 1,
+        "ghcp-monitor": 2,
+        "ptu": 2
+      }
+    },
+    {
+      "date": "2026-09-16",
+      "count": 32,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1,
+        "gh-cost-compass": 21,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-09-17",
+      "count": 62,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 1,
+        "gh-cost-compass": 49,
+        "ms-learn": 1,
+        "rally": 2
+      }
+    },
+    {
+      "date": "2026-09-18",
+      "count": 15,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1,
+        "gh-cost-compass": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-09-19",
+      "count": 20,
+      "repos": {
+        "myenergy": 13,
+        "sujithq.github.io": 1,
+        "mycrypto": 5
+      }
+    },
+    {
+      "date": "2026-09-20",
+      "count": 14,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-09-21",
+      "count": 9,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-09-22",
+      "count": 8,
+      "repos": {
+        "myenergy": 8
+      }
+    },
+    {
+      "date": "2026-09-23",
+      "count": 8,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-09-24",
+      "count": 31,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1,
+        "ghcp-monitor": 1
+      }
+    },
+    {
+      "date": "2026-09-25",
+      "count": 8,
+      "repos": {
+        "myenergy": 8
+      }
+    },
+    {
+      "date": "2026-09-26",
+      "count": 14,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-09-27",
+      "count": 50,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-09-28",
+      "count": 22,
+      "repos": {
+        "myenergy": 5,
+        "sujithq.github.io": 1,
+        "model-evaluator": 14
+      }
+    },
+    {
+      "date": "2026-09-29",
+      "count": 10,
+      "repos": {
+        "myenergy": 6,
+        "sujithq.github.io": 2,
+        "model-evaluator": 2
+      }
+    },
+    {
+      "date": "2026-09-30",
+      "count": 24,
+      "repos": {
+        "myenergy": 4,
+        "sujithq.github.io": 5,
+        "sujithq": 3,
+        "ptu": 3,
+        "ai-ready": 5
+      }
+    },
+    {
+      "date": "2026-10-01",
+      "count": 11,
+      "repos": {
+        "myenergy": 6,
+        "sujithq.github.io": 1,
+        "ptu": 4
+      }
+    },
+    {
+      "date": "2026-10-02",
+      "count": 45,
+      "repos": {
+        "myenergy": 8,
+        "model-meridian": 26,
+        "sujithq.github.io": 1,
+        "ptu": 6,
+        "ms-learn": 1,
+        "mycrypto": 2
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "count": 32,
+      "repos": {
+        "myenergy": 11,
+        "sujithq.github.io": 1,
+        "gh-copilot-cli-model-switcher": 2,
+        "model-meridian": 1
+      }
+    },
+    {
+      "date": "2026-10-04",
+      "count": 40,
+      "repos": {
+        "myenergy": 11,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-05",
+      "count": 52,
+      "repos": {
+        "myenergy": 6,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-10-06",
+      "count": 31,
+      "repos": {
+        "myenergy": 8,
+        "model-meridian": 1,
+        "sujithq.github.io": 1,
+        "model-evaluator": 10,
+        "sutowe": 1
+      }
+    },
+    {
+      "date": "2026-10-07",
+      "count": 15,
+      "repos": {
+        "myenergy": 6,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-08",
+      "count": 40,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-10-09",
+      "count": 70,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "count": 29,
+      "repos": {
+        "myenergy": 11,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-10-11",
+      "count": 25,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-12",
+      "count": 20,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 2,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-10-13",
+      "count": 41,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "count": 77,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-15",
+      "count": 75,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 2
+      }
+    },
+    {
+      "date": "2026-10-16",
+      "count": 52,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 27,
+        "model-meridian": 2
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "count": 27,
+      "repos": {
+        "myenergy": 11,
+        "sujithq.github.io": 4,
+        "model-meridian": 3
+      }
+    },
+    {
+      "date": "2026-10-18",
+      "count": 28,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-19",
+      "count": 10,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-20",
+      "count": 15,
+      "repos": {
+        "myenergy": 6,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-21",
+      "count": 22,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 1,
+        "glow": 9,
+        "model-evaluator": 1
+      }
+    },
+    {
+      "date": "2026-10-22",
+      "count": 26,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1,
+        "glow": 12,
+        "model-evaluator": 5
+      }
+    },
+    {
+      "date": "2026-10-23",
+      "count": 30,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "count": 45,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-25",
+      "count": 34,
+      "repos": {
+        "myenergy": 12,
+        "sujithq.github.io": 1,
+        "solar-agent-character": 4
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "count": 95,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1,
+        "model-meridian": 4,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-10-27",
+      "count": 120,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 2,
+        "model-meridian": 4
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "count": 80,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1,
+        "model-meridian": 6,
+        "sujithq": 2
+      }
+    },
+    {
+      "date": "2026-10-29",
+      "count": 36,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1,
+        "madebyq/fictional-octo-palm-tree": 5
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "count": 55,
+      "repos": {
+        "myenergy": 8,
+        "solar-systray-rust": 7,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "count": 15,
+      "repos": {
+        "myenergy": 10,
+        "solar-systray-rust": 1,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "count": 37,
+      "repos": {
+        "myenergy": 8,
+        "solar-systray-rust": 7,
+        "sujithq.github.io": 1,
+        "solar-home": 14
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "count": 31,
+      "repos": {
+        "myenergy": 8,
+        "solar-systray-rust": 16,
+        "sujithq.github.io": 1,
+        "solar-home": 1
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "count": 34,
+      "repos": {
+        "myenergy": 10,
+        "solar-systray-rust": 2,
+        "sujithq.github.io": 1,
+        "badger/home": 1
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "count": 15,
+      "repos": {
+        "myenergy": 5,
+        "sujithq.github.io": 1,
+        "solar-home": 4
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "count": 47,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "count": 16,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "count": 12,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "count": 15,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "count": 9,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "count": 8,
+      "repos": {
+        "myenergy": 4,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "count": 11,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "count": 35,
+      "repos": {
+        "myenergy": 6,
+        "solar-systray-rust": 4,
+        "sujithq.github.io": 1,
+        "solar-home": 3,
+        "ms-learn": 1,
+        "dotnet-stacked-pr-demo": 4
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "count": 11,
+      "repos": {
+        "myenergy": 9,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "count": 11,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "count": 27,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "count": 8,
+      "repos": {
+        "myenergy": 6,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "count": 13,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "copilot-intermediate-gallery-repo": 3
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "count": 16,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1,
+        "ai-capacity-compas": 6,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "count": 16,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1,
+        "ai-capacity-compas": 5,
+        "model-evaluator": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "count": 17,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1,
+        "model-evaluator": 8
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "count": 13,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1,
+        "model-evaluator": 1
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "count": 9,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 2
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "count": 8,
+      "repos": {
+        "myenergy": 5,
+        "sujithq.github.io": 1,
+        "model-evaluator": 2
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "count": 14,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1,
+        "copilot-harness-regression": 4
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "count": 17,
+      "repos": {
+        "myenergy": 5,
+        "sujithq.github.io": 1,
+        "energy-invoice-dashboard": 7,
+        "energy": 3
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "count": 10,
+      "repos": {
+        "myenergy": 6,
+        "sujithq.github.io": 1,
+        "energy-invoice-dashboard": 1,
+        "nexus-nuget-quarantine-poc": 1
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "count": 10,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "count": 8,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "count": 11,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "count": 30,
+      "repos": {
+        "myenergy": 5,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "count": 51,
+      "repos": {
+        "myenergy": 5,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "count": 59,
+      "repos": {
+        "myenergy": 3
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "count": 6,
+      "repos": {
+        "myenergy": 2,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "solar-home": 2
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "count": 17,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "count": 8,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "count": 25,
+      "repos": {
+        "myenergy": 8,
+        "sujithq.github.io": 1,
+        "career": 15
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "count": 25,
+      "repos": {
+        "myenergy": 6,
+        "sujithq.github.io": 1,
+        "career": 4
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "count": 26,
+      "repos": {
+        "myenergy": 6,
+        "sujithq.github.io": 1,
+        "beursrally": 16
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "count": 9,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1,
+        "ms-learn": 1
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "count": 9,
+      "repos": {
+        "myenergy": 4,
+        "sujithq.github.io": 1,
+        "beursrally": 4
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "count": 12,
+      "repos": {
+        "myenergy": 6,
+        "sujithq.github.io": 1,
+        "ms-learn": 1,
+        "solar-home": 2,
+        "copilot-finops-demo": 1
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "count": 9,
+      "repos": {
+        "myenergy": 5,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "count": 23,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1,
+        "optionslab": 14
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "count": 5,
+      "repos": {
+        "myenergy": 4,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "count": 7,
+      "repos": {
+        "myenergy": 5,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "count": 14,
+      "repos": {
+        "myenergy": 10,
+        "sujithq.github.io": 1,
+        "beursrally": 3
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "count": 8,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "count": 10,
+      "repos": {
+        "myenergy": 7,
+        "sujithq.github.io": 1,
+        "gh-2026-overview": 1
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-22",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-23",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-24",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-28",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-29",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-30",
+      "count": 0,
+      "repos": {}
+    },
+    {
+      "date": "2026-12-31",
+      "count": 0,
+      "repos": {}
+    }
+  ]
+}
