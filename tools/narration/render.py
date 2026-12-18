@@ -12,7 +12,7 @@ engine = Kokoro(".voice/kokoro-v1.0.onnx", ".voice/voices-v1.0.bin")
 voice = "af_heart"
 lexicon = {"Quintelier": "Kwin tuh leer", "sujithq": "Sujith Q", "FinOps": "Fin Ops",
            "Copilot": "Co pilot", "myenergy": "my energy"}
-out = Path("public/audio")
+out = Path(".voice/rough")
 out.mkdir(parents=True, exist_ok=True)
 audition = Path("docs/voice-audition")
 audition.mkdir(parents=True, exist_ok=True)
@@ -52,4 +52,4 @@ for section in Path("story/script.md").read_text(encoding="utf8").split("\n## ")
         if "--audition" in sys.argv:
             break
 if "--audition" not in sys.argv:
-    Path("story/timing.json").write_text(json.dumps(timings, indent=2) + "\n", encoding="utf8")
+    (out / "timing.json").write_text(json.dumps(timings, indent=2) + "\n", encoding="utf8")

@@ -2,8 +2,9 @@
 
 Inspired by Jan Helin's [A Very Fusion Christmas](https://github.com/jfhelin/a-very-fusion-christmas). Camera timing, a continuing score at decisions and landscape/portrait review informed the approach. No code, story, audio or artwork from that film is included.
 
-- [Kokoro-82M v1.0](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0), US English `af_heart`, speed 1.04, via [kokoro-onnx 0.4.9](https://github.com/thewh1teagle/kokoro-onnx) (MIT), CPU ONNX v1.0 release. Only generated MP3s are included, not models or voice weights. This remains the voice of the whole rough cut.
-- [Microsoft Azure Speech MAI-Voice-2.1](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) (public preview), `en-US-Harper`, `en-US-Sage` and `en-GB-Harry`, `narrator` style. Cold-open auditions only, generated under Microsoft Azure service terms. No final voice has been selected.
+- [Kokoro-82M v1.0](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0), US English `af_heart`, speed 1.04, via [kokoro-onnx 0.4.9](https://github.com/thewh1teagle/kokoro-onnx) (MIT), audition only. No models or voice weights are distributed.
+- [Microsoft Azure Speech MAI-Voice-2.1](https://learn.microsoft.com/azure/ai-services/speech-service/mai-voices) (public preview), `en-US-Harper` in `narrator` style for the film and teaser. `en-US-Sage` and `en-GB-Harry` are auditions only. Generated under Microsoft Azure service terms.
+- Offline alignment: [wav2vec2-base-960h](https://huggingface.co/Xenova/wav2vec2-base-960h) (Apache-2.0) via ONNX Runtime (MIT). Printable geometry: [Manifold](https://github.com/elalish/manifold) (Apache-2.0), build only.
 - Original Web Audio tones and synthesized noise; no sampled music. Georgia, Segoe UI and Consolas are system font preferences only; no fonts are distributed.
 - Three.js and OrbitControls (MIT), Vite and Vitest (MIT), TypeScript and Playwright (Apache-2.0). GitHub contribution data from the GitHub GraphQL API.
 
