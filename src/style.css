@@ -45,8 +45,13 @@ button[aria-pressed=true],summary { color:var(--gold) }
 #explore p { margin:8px 0; overflow-wrap:anywhere }
 #explore details { margin:10px 0 }
 #explore button { padding:6px 10px; font-size:.8rem }
-.off { opacity:.32!important; text-decoration:line-through }
+.off { text-decoration:line-through; color:#bdc9da!important; background:#0b1628 }
+#flat .off { opacity:.08!important; pointer-events:none }
 #info { left:auto; right:4vw; white-space:pre-line; overflow-wrap:anywhere; pointer-events:none }
+#download { position:fixed; z-index:2; bottom:calc(4vh + 64px); left:50%; transform:translateX(-50%); padding:11px 22px; color:#111c32; font-weight:650; border-radius:24px; text-decoration:none; background:var(--gold); white-space:nowrap }
+#download:focus-visible,input:focus-visible { outline:3px solid #79d9ff; outline-offset:4px }
+#explore label { display:block; margin-top:10px }
+#explore input { background:#14253e; color:white; border:1px solid #496079; border-radius:6px; padding:6px }
 #flat { position:fixed; inset:36% 4% 24%; overflow:auto; background:#09142a }
 #flat>div { display:grid; grid-template-columns:repeat(53,minmax(9px,1fr)); gap:2px }
 #flat button { aspect-ratio:1; border:0; padding:0; border-radius:2px; margin:0 }
@@ -65,11 +70,22 @@ body:not([data-mode]) #flat { left:50% }
   nav { padding:4px; max-width:99vw }
   nav button { padding:11px 1.9vw; font-size:clamp(11px,3.2vw,14px) }
   #title,#explore { top:9vh }
-  #info { top:auto; bottom:14vh }
-  #explore { max-height:52vh; padding:12px }
+  #info { top:auto; bottom:calc(4vh + 120px); max-height:20vh }
+  #explore { max-height:calc(87dvh - 145px); padding:12px }
+  #explore:has(details[open]) { width:92vw }
+  #explore:has(details[open]) ~ #help:not([hidden]) { z-index:4 }
   .panel { padding:15px }
   #question button { font-size:.87rem }
   body:not([data-mode]) #flat { inset:10% 4% 55% }
+}
+@media(prefers-reduced-motion: no-preference) {
+  #title { animation:land .35s ease-out }
+  .panel:not(#info) { animation:land .2s ease-out }
+  @keyframes land { from { opacity:0 } to { opacity:1 } }
+}
+@media(pointer:coarse) {
+  nav button, #explore button, summary { min-height:44px }
+  summary { display:list-item; padding-top:10px }
 }
 @media(max-height:540px) {
   main { bottom:5vh; top:auto; transform:none }

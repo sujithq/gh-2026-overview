@@ -20,10 +20,11 @@
   </main>
   <section id="title" hidden><small id="chapter"></small><h2 id="label"></h2><div id="detail"></div></section>
   <section id="question" class="panel" hidden aria-live="polite"></section>
-  <section id="info" class="panel" hidden></section>
+  <section id="info" class="panel" hidden aria-live="polite"></section>
   <section id="explore" class="panel" hidden></section>
-  <section id="help" class="panel" hidden></section>
-  <div id="caption" hidden aria-live="polite"></div>
+  <section id="help" role="dialog" aria-modal="true" aria-label="Chapters and controls" class="panel" hidden></section>
+  <div id="caption" hidden aria-live="polite" aria-atomic="true"></div>
+  <a id="download" download hidden>Download STL ↓</a>
   <nav hidden>
     <div id="track"></div>
     <button id="prev" aria-label="Previous chapter">◀</button>

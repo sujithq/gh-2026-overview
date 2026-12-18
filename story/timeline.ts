@@ -13,8 +13,9 @@ export type Shot = {
 }
 export const landing = 1.7
 export const tail = 0.35
+export const printDuration = 5
 export const duration = Object.values(timing).flatMap(c => c.lines)
-  .reduce((seconds, l) => seconds + l.duration + landing + tail, 0)
+  .reduce((seconds, l) => seconds + l.duration + landing + tail, printDuration)
 export const visits = { energy: 0, web: 5, platform: 4 }
 export type Visit = keyof typeof visits
 

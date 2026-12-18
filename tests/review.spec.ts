@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test'
+import { readFileSync } from 'node:fs'
 import { timeline } from '../story/timeline'
 import { transform } from '../src/data'
 
@@ -45,10 +46,22 @@ test('play every shot, branch, answer and explore', async ({page},testInfo) => {
       }
     }
   }
+  await expect(page.locator('#download')).toBeVisible({timeout:16000})
+  await page.waitForTimeout(3100)
+  await expect(page.locator('#label')).toHaveText('Made to print')
+  await capture('11-print')
+  const download = page.waitForEvent('download')
+  await press('#download')
+  const model = await download
+  expect(model.suggestedFilename()).toBe('sujithq-2026-github-skyline.stl')
+  expect(readFileSync(await model.path()).equals(readFileSync(`public/${model.suggestedFilename()}`))).toBe(true)
   await expect(page.locator('#explore')).toBeVisible({ timeout:16000 })
   await press('summary')
   await press('#explore button')
   await capture('explore')
+  await press('summary')
+  await page.locator('input[type=date]').fill('2026-01-02')
+  await expect(page.locator('#info')).toContainText('2 Jan')
   await press('#free')
   await page.keyboard.press('p')
   await expect(page.locator('#pause')).toHaveText('Play')
@@ -57,6 +70,29 @@ test('play every shot, branch, answer and explore', async ({page},testInfo) => {
   await page.keyboard.press('ArrowRight')
   await expect(page.locator('#chapter')).toContainText('street plan')
   expect(errors).toEqual([])
+})
+
+test('reduced motion and MP3 fallback with muted captions', async ({page}) => {
+  await page.emulateMedia({reducedMotion:'reduce'})
+  await page.addInitScript(() => {
+    const supports = HTMLMediaElement.prototype.canPlayType
+    HTMLMediaElement.prototype.canPlayType = function(type) {
+      return type.includes('ogg') ? '' : supports.call(this,type)
+    }
+  })
+  await page.goto('./')
+  await expect(page.locator('#runtime')).not.toBeEmpty()
+  const mp3 = page.waitForResponse(r=>r.url().endsWith('/first-0.mp3'))
+  await page.click('#start')
+  expect((await mp3).ok()).toBe(true)
+  await page.keyboard.press('c')
+  await page.keyboard.press('m')
+  await expect(page.locator('#caption')).toBeVisible()
+  await page.keyboard.press('?')
+  await page.keyboard.press('Tab')
+  await expect(page.locator('#help button').first()).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect(page.locator('#menu')).toBeFocused()
 })
 
 test('calendar without WebGL', async ({page}) => {

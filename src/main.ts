@@ -1,9 +1,9 @@
 import './style.css'
 import { type City, format, monthName, rank, top, transform } from './data'
 import { districts } from './config/districts'
-import { scene } from './scene'
+import { modelURL, scene } from './scene'
 import { Sound } from './sound'
-import { duration, landing, tail, timeline, visits, type Stop, type Visit } from '../story/timeline'
+import { duration, landing, printDuration, tail, timeline, visits, type Stop, type Visit } from '../story/timeline'
 
 const el = (id: string) => document.getElementById(id)!
 function button(parent: HTMLElement, text: string, action: () => void) {
@@ -27,6 +27,10 @@ function run(city: City) {
   const canvas = document.querySelector('canvas')!, nav = document.querySelector('nav')!
   const question = el('question'), help = el('help'), explore = el('explore'), info = el('info')
   const caption = el('caption'), flat = el('flat')
+  const download = document.querySelector<HTMLAnchorElement>('#download')!
+  download.href = modelURL
+  let printing = false
+  let lastInspected = -1
   let chapters = timeline(city)
   let chapter = 0, line = 0, version = 0, begins = Infinity
   let paused = false, muted = false, captions = true, waiting = false, resumeAfterHelp = false
@@ -34,6 +38,8 @@ function run(city: City) {
   let sound: Sound
   const cue = () => chapters[chapter].cues[line]
   const inspect = (i: number) => {
+    if (lastInspected === i && !info.hidden) return
+    lastInspected = i
     const day = city.days[i]
     info.hidden = false
     info.textContent = `${format(day.date)} · ${day.count} contributions\n` +
@@ -44,7 +50,8 @@ function run(city: City) {
     canvas.hidden = true
     flat.hidden = false
     const grid = document.createElement('div'), table = document.createElement('table')
-    table.innerHTML = '<tr><th>Date</th><th>Contributions</th><th>District</th></tr>'
+    table.createCaption().textContent = 'Daily activity · 2026'
+    table.insertAdjacentHTML('beforeend','<tr><th>Date</th><th>Contributions</th><th>District</th></tr>')
     for (const d of city.days) {
       const cell = button(grid,'', () => inspect(d.i))
       cell.setAttribute('aria-label', `${d.date}: ${d.count}`)
@@ -62,6 +69,7 @@ function run(city: City) {
   view?.show(overview,mode,true)
   function controls() {
     const free = mode === 'explore'
+    download.hidden = !free
     el('intro').hidden = mode !== 'intro'
     el('title').hidden = free || waiting
     nav.hidden = false
@@ -82,6 +90,9 @@ function run(city: City) {
     sound.stop()
     version++
     waiting = false
+    printing = false
+    flat.querySelectorAll('.off,.lit').forEach(b=>b.classList.remove('off','lit'))
+    flat.querySelectorAll('tr[hidden]').forEach(row=>row.removeAttribute('hidden'))
     begins = Infinity
   }
   function play(index: number, part = 0, cut = false) {
@@ -92,6 +103,7 @@ function run(city: City) {
     line = part
     controls()
     const { shot,file } = cue(), current = version
+    if (shot.scene === 'night') void view?.preparePrint()
     el('chapter').textContent = `${String(chapter+1).padStart(2,'0')}  /  ${chapters[chapter].title}`
     el('label').textContent = shot.label
     el('detail').textContent = shot.detail
@@ -103,7 +115,7 @@ function run(city: City) {
     const now = sound.context.currentTime
     sound.wind.gain.setTargetAtTime(shot.scene === 'night' ? .09 : 0,now,.6)
     if (!chapter && !line) [220,330,440].forEach((f,i) => sound.tone(f,now+i*.28,1,.045))
-    if (shot.scene === 'street') sound.tone(880,now,1.6,.035)
+    if (shot.scene === 'street') sound.tone(880,now+landing-.52,1.25,.028)
     sound.load(file).then(buffer => {
       if (version !== current) return
       begins = sound.context.currentTime + landing
@@ -111,6 +123,22 @@ function run(city: City) {
     })
   }
   function advance() {
+    if (chapter === chapters.length-1 && line === 1 && !printing) {
+      printing = true
+      begins = Infinity
+      const current = version
+      Promise.resolve(view?.preparePrint()).then(() => {
+        if (current !== version) return
+        view?.printModel()
+        el('label').textContent = 'Made to print'
+        el('detail').textContent = 'sujithq 2026 · 142.5 × 28.5 × 35 mm'
+        el('track').style.setProperty('--progress','100%')
+        download.hidden = false
+        begins = sound.context.currentTime
+        sound.tone(523.25,begins,2.8,.035)
+      })
+      return
+    }
     if (line === 0) play(chapter,1)
     else play(chapter+1)
   }
@@ -183,7 +211,20 @@ function run(city: City) {
     ranking.textContent = city.repos.map(([r,n])=>`${r} · ${n}`).join('\n')
     details.append(list,ranking)
     explore.append(details)
-    if (view) explore.append('Drag to orbit · Scroll or pinch to zoom · Tap a roof')
+    if (view) {
+      explore.append('Drag to orbit · Scroll or pinch to zoom · Tap a roof')
+      const date = document.createElement('input')
+      date.type = 'date'
+      date.min = date.value = city.days[0].date
+      date.max = city.days.at(-1)!.date
+      const label = document.createElement('label')
+      label.append('Inspect day ',date)
+      date.onchange = () => {
+        const day = city.days.find(d=>d.date === date.value)
+        if (day) inspect(day.i)
+      }
+      explore.append(label)
+    }
   }
   function pause() {
     paused = !paused
@@ -196,6 +237,8 @@ function run(city: City) {
       help.hidden = true
       question.hidden = !waiting
       if (resumeAfterHelp) pause()
+      const focus = waiting ? question.querySelector('button:not([hidden])') : el('menu')
+      if (focus instanceof HTMLElement) focus.focus()
       return
     }
     resumeAfterHelp = !paused && !waiting && mode === 'film'
@@ -226,6 +269,17 @@ function run(city: City) {
   window.onkeydown = event => {
     if (event.ctrlKey || event.altKey || event.metaKey || event.repeat) return
     const key = event.key.toLowerCase()
+    if (event.target instanceof HTMLInputElement) return
+    if (!help.hidden && key === 'tab') {
+      const buttons = Array.from(help.querySelectorAll('button'))
+      const edge = event.shiftKey ? buttons[0] : buttons.at(-1)
+      if (document.activeElement === edge) {
+        event.preventDefault()
+        const destination = event.shiftKey ? buttons.at(-1) : buttons[0]
+        destination?.focus()
+      }
+      return
+    }
     if (key === 'e') return roam()
     if (mode === 'intro') return
     if (key === 'escape' && !help.hidden) return menu()
@@ -244,6 +298,11 @@ function run(city: City) {
     view?.render(delta)
     if (mode === 'film' && !waiting && help.hidden && begins !== Infinity) {
       const t = sound.context.currentTime - begins, current = cue()
+      if (printing) {
+        if (t >= printDuration) roam()
+        requestAnimationFrame(tick)
+        return
+      }
       const text = current.captions.findLast(c => c.at <= t)?.text
       caption.hidden = !text || t >= current.duration || !(captions || muted)
       if (text && caption.textContent !== text) caption.textContent = text

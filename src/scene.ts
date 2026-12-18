@@ -4,13 +4,19 @@ import type { Shot } from '../story/timeline'
 import { districts } from './config/districts'
 import type { City } from './data'
 
+export const modelURL = `${import.meta.env.BASE_URL}sujithq-2026-github-skyline.stl`
+
 export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: number) => void) {
   const context = canvas.getContext('webgl2', { alpha: true, antialias: true })
   if (!context) return
   const renderer = new T.WebGLRenderer({ canvas, context, alpha: true, antialias: true })
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75))
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5))
   const world = new T.Scene(), camera = new T.PerspectiveCamera(40, 1, .05, 250)
+  const streets = new T.Group()
+  world.add(streets)
+  let dirty = true
   const orbit = new OrbitControls(camera, canvas)
+  orbit.addEventListener('change', () => { dirty = true })
   orbit.enabled = false
   orbit.maxPolarAngle = Math.PI * .49
   orbit.minDistance = 3
@@ -19,11 +25,13 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
   const mesh = (material: T.Material, count = city.days.length) => {
     const instances = new T.InstancedMesh(box, material, count)
     instances.frustumCulled = false
-    world.add(instances)
+    streets.add(instances)
     return instances
   }
   const basic = () => new T.MeshBasicMaterial()
+  const sunlight = { value: 1 }
   const blocks = mesh(new T.ShaderMaterial({
+    uniforms: { sunlight },
     vertexShader: `
       varying vec3 tint, side, pos;
       void main(){
@@ -34,13 +42,16 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
       }`,
     fragmentShader: `
       varying vec3 tint, side, pos;
+      uniform float sunlight;
       void main(){
         vec2 cell=vec2((pos.x+pos.z)*7., pos.y*5.);
         float light=fract(sin(dot(floor(cell),vec2(41.31,13.21)))*1214.);
         vec2 edge=abs(fract(cell)-.5);
         float windows=(1.-smoothstep(.22,.35,max(edge.x,edge.y)))*step(.39,light);
-        float face=.045+.05*side.z+.028*side.x;
-        vec3 glass=vec3(.006,.016,.038)+tint*(face+windows*.72);
+        float face=.085+.05*side.z+.028*side.x;
+        float sheen=smoothstep(.0,5.,pos.y)*.13;
+        float stripe=smoothstep(.42,.5,edge.y);
+        vec3 glass=vec3(.006,.016,.038)+tint*((face+sheen)*(1.-.6*stripe)*sunlight+windows*.82);
         gl_FragColor=vec4(side.y>.5?tint:glass,1.);
         #include <colorspace_fragment>
       }`,
@@ -49,7 +60,23 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
   const base = new T.Mesh(box, new T.MeshBasicMaterial({ color: '#0e1c32' }))
   base.scale.set(53.45,.36,7.45)
   base.position.y = -.235
-  world.add(base)
+  streets.add(base)
+  const key = new T.DirectionalLight(0xffedd2,2.6)
+  key.position.set(-10,14,6)
+  world.add(new T.HemisphereLight(0xfff4e0,0x7996c7,1.5),key)
+  let print: T.Mesh | undefined
+  let loading: Promise<void> | undefined
+  let printTime = 0
+  function preparePrint() {
+    return loading ??= import('three/addons/loaders/STLLoader.js').then(async ({ STLLoader }) => {
+      const geometry = await new STLLoader().loadAsync(modelURL)
+      geometry.translate(-71.25,-14.25,0).rotateX(-Math.PI/2)
+      print = new T.Mesh(geometry,new T.MeshStandardMaterial({color:0xffdeb2,roughness:.72}))
+      print.visible = false
+      print.position.y = -.42
+      world.add(print)
+    })
+  }
   const grid = new T.GridHelper(130,130,0x254565,0x254565)
   grid.position.y = -.45
   grid.material.transparent = true
@@ -63,15 +90,17 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
     xyz.slice(city.streak.start,city.streak.start+city.streak.length).map(p =>
       p.clone().add(new T.Vector3(0,.36,0)))),
     new T.LineBasicMaterial({ color: 0xffffff }))
-  world.add(path)
+  streets.add(path)
   const snow = new T.Points(new T.BufferGeometry().setAttribute('position',
     new T.Float32BufferAttribute(Array.from({ length: 2400 }, (_,i) =>
       (Math.random() - .5) * [66, 24, 22][i%3]), 3)),
     new T.PointsMaterial({ color: 0xdaecff, size: .055, transparent: true, opacity: .68 }))
-  world.add(snow)
+  streets.add(snow)
   let shot: Shot, start = false, hidden = new Set<number>()
   let active = new Set<number>()
   function draw() {
+    dirty = true
+    sunlight.value = shot.scene === 'night' ? .26 : .84 + .35*Math.sin((city.days[shot.focus[0]]?.month ?? 0)*Math.PI/6)
     const single = shot.scene === 'single'
     base.visible = !single
     path.visible = active.size === city.streak.length && active.has(city.streak.start)
@@ -92,7 +121,7 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
       }
       place(plates, -.025, .94, .05, color.clone().multiplyScalar(d.count ? .54 : .05))
       place(blocks, y/2, .73, y, color, y > 0)
-      place(caps, y+.024, .76, .048, color, y > 0)
+      place(caps, y+.024, .76, .048, color.clone().multiplyScalar(shot.scene === 'night' ? .48 : .9), y > 0)
       const mark = !single && (city.beacons.has(i) || (focus && active.size === 1))
       place(beams, y+.72, .022, 1.36, color, mark)
       place(lights, y+1.44, .14, .14, color.clone().lerp(new T.Color('white'), .6), mark)
@@ -131,16 +160,30 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
     if (progress) move()
   }
   function move() {
+    dirty = true
     const t = progress ** 2 * (3 - 2 * progress)
     orbit.target.lerpVectors(oldTarget, target, t)
     camera.position.lerpVectors(oldEye, eye, t)
     camera.lookAt(orbit.target)
   }
+  function framePrint() {
+    target.set(0,4,0)
+    if (camera.aspect < 1) {
+      eye.set(76,44,24).multiplyScalar(Math.max(1.15,.56/camera.aspect))
+    } else {
+      eye.set(14,19,Math.max(36,84/camera.aspect))
+    }
+  }
   function resize() {
+    dirty = true
     camera.aspect = canvas.clientWidth / canvas.clientHeight
     camera.updateProjectionMatrix()
     renderer.setSize(canvas.clientWidth, canvas.clientHeight, false)
-    if (shot && !orbit.enabled) frame(true)
+    if (print?.visible) {
+      framePrint()
+      progress = 1
+      move()
+    } else if (shot && !orbit.enabled) frame(true)
   }
   resize()
   window.addEventListener('resize', resize)
@@ -152,10 +195,28 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
     const hit = ray.intersectObjects([blocks,plates,caps])[0]?.instanceId
     if (hit !== undefined && !hidden.has(city.days[hit].district)) inspect(hit)
   }
-  canvas.onpointermove = e => { if (!e.buttons && e.pointerType === 'mouse') pick(e) }
-  canvas.onpointerup = pick
+  let hover: PointerEvent | undefined
+  let downX = 0, downY = 0
+  canvas.onpointerdown = e => { downX = e.clientX; downY = e.clientY }
+  canvas.onpointermove = e => { if (!e.buttons && e.pointerType === 'mouse') hover = e }
+  canvas.onpointerup = e => { if (Math.hypot(e.clientX-downX,e.clientY-downY)<6) pick(e) }
   return {
+    preparePrint,
+    printModel() {
+      if (!print) throw Error('Printable geometry is not ready')
+      streets.visible = false
+      print.visible = true
+      printTime = reduced.matches ? 1 : 0
+      print.scale.set(.35,.35*printTime,.35)
+      framePrint()
+      oldEye.copy(camera.position)
+      oldTarget.copy(orbit.target)
+      progress = printTime
+      move()
+    },
     show(next: Shot, mode: 'intro' | 'film' | 'explore', cut = false) {
+      streets.visible = true
+      if (print) print.visible = false
       shot = next
       start = mode === 'intro'
       active = new Set(next.focus)
@@ -171,12 +232,26 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
       draw()
     },
     render(delta: number) {
+      if (hover) {
+        pick(hover)
+        hover = undefined
+      }
+      if (print?.visible && printTime < 1 && delta) {
+        printTime = Math.min(1,printTime+delta/2.8)
+        print.scale.y = .35*printTime
+        dirty = true
+      }
       if (!orbit.enabled && progress < 1) {
         progress = Math.min(1, progress + delta/1.5)
         move()
       }
-      if (snow.visible && !reduced.matches) snow.position.y = 6 - (6 - snow.position.y + delta*.45) % 6
+      if (streets.visible && snow.visible && !reduced.matches && delta) {
+        snow.position.y = 6 - (6 - snow.position.y + delta*.45) % 6
+        dirty = true
+      }
+      if (!dirty) return
       renderer.render(world,camera)
+      dirty = false
     },
   }
 }
