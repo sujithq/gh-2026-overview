@@ -1,15 +1,17 @@
 import { execFileSync } from 'node:child_process'
-import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs'
+import { config, current, frozen, readJSON, shortName } from './config.ts'
+import { checkedSnapshot } from './calendar.ts'
 
-const from = '2026-01-01T00:00:00Z'
-const to = '2026-12-31T23:59:59Z'
+const { username, year } = config
+const from = `${year}-01-01T00:00:00Z`
+const to = `${year}-12-31T23:59:59Z`
 const asOf = new Date().toISOString().slice(0, 10)
 mkdirSync('public/data', { recursive: true })
-if (existsSync('fixtures/2026.final.json')) {
-  copyFileSync('fixtures/2026.final.json','public/data/2026.json')
+if (existsSync(frozen)) {
+  writeFileSync(current,JSON.stringify(checkedSnapshot(readJSON(frozen),config)))
   process.exit(0)
 }
-if (asOf > '2027-01-01') throw Error('Refresh closed. Restore the frozen 2026 snapshot.')
 const token = process.env.GH_TOKEN || execFileSync('gh', ['auth', 'token'], { encoding: 'utf8' }).trim()
 type Entry = { occurredAt: string; commitCount?: number }
 type Bucket = {
@@ -22,12 +24,12 @@ type Collection = {
   commits: Bucket[]; issues: Bucket[]; pulls: Bucket[]
 }
 async function read(start: string, end: string, fields: string): Promise<Collection> {
-  const query = `query($start: DateTime!, $end: DateTime!) {
-    user(login:"sujithq") { contributionsCollection(from:$start,to:$end) { ${fields} } }
+  const query = `query($login: String!, $start: DateTime!, $end: DateTime!) {
+    user(login:$login) { contributionsCollection(from:$start,to:$end) { ${fields} } }
   }`
   const response = await fetch('https://api.github.com/graphql', {
     method: 'POST', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ query, variables: { start, end } }),
+    body: JSON.stringify({ query, variables: { login:username, start, end } }),
   })
   if (!response.ok) throw Error(`GitHub returned ${response.status}`)
   const result = await response.json()
@@ -37,8 +39,8 @@ async function read(start: string, end: string, fields: string): Promise<Collect
 const { contributionCalendar } = await read(from, to,
   'contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }')
 const days = contributionCalendar.weeks.flatMap(w => w.contributionDays)
-  .map(({ date, contributionCount }) => ({ date, count: contributionCount, repos: {} as Record<string, number> }))
-if (days.length !== 365 || days.reduce((n, d) => n + d.count, 0) !== contributionCalendar.totalContributions)
+  .map(({ date, contributionCount }) => ({ date, count: contributionCount, repos: Object.create(null) as Record<string, number> }))
+if (days.reduce((n, d) => n + d.count, 0) !== contributionCalendar.totalContributions)
   throw Error('Incomplete contribution calendar')
 const byDate = new Map(days.map(d => [d.date, d]))
 const fields = ['commit', 'issue', 'pullRequest'].map((kind, i) =>
@@ -63,9 +65,8 @@ async function collect(start: number, end: number): Promise<void> {
   }
   for (const { repository, contributions } of groups.flat()) {
     if (repository.visibility !== 'PUBLIC') continue
-    const full = repository.nameWithOwner.toLowerCase()
-    if (full === 'sujithq/sujithq.github.io.dev') continue
-    const repo = full.replace(/^sujithq\//, '')
+    const repo = shortName(repository.nameWithOwner,username)
+    if (config.exclude.includes(repo)) continue
     for (const event of contributions.nodes) {
       // GitHub may include a boundary day in both adjacent commit windows.
       if (event.occurredAt.slice(0, 10) < iso(start).slice(0, 10) ||
@@ -77,4 +78,4 @@ async function collect(start: number, end: number): Promise<void> {
   }
 }
 await collect(Date.parse(from), Date.parse(to))
-writeFileSync('public/data/2026.json', JSON.stringify({ asOf, days }, null, 2) + '\n')
+writeFileSync(current, JSON.stringify(checkedSnapshot({ username,year,asOf,days },config), null, 2) + '\n')
