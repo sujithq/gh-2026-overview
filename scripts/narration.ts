@@ -79,7 +79,4 @@ export function stageNarration() {
   writeFileSync('.skyline/timing.json',JSON.stringify(timing))
 }
 
-if (import.meta.main) {
-  if (process.argv.includes('--plan')) process.stdout.write(JSON.stringify(plan(config)))
-  else stageNarration()
-}
+if (import.meta.main && process.argv.includes('--plan')) process.stdout.write(JSON.stringify(plan(config)))

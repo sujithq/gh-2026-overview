@@ -1,8 +1,7 @@
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import Module from 'manifold-3d'
 import { Vector3 } from 'three'
-import { type City, printWidth, transform } from '../src/data.ts'
-import { modelLabel, modelName, year } from '../src/config/districts.ts'
+import { type City, printWidth } from '../src/data.ts'
+import { modelLabel } from '../src/config/districts.ts'
 
 // Seven-row lettering on the vertical front face, each bit a 1 mm stroke.
 const glyphs: Record<string,number[]> = {
@@ -61,12 +60,4 @@ export async function skyline(city: City, label = modelLabel) {
     }
   }
   return bytes
-}
-
-if (import.meta.main) {
-  const file = `.skyline/public/data/${year}.json`
-  const bytes = await skyline(transform(JSON.parse(readFileSync(file,'utf8'))))
-  mkdirSync('dist',{recursive:true})
-  for (const dir of ['.skyline/public','dist']) writeFileSync(`${dir}/${modelName}`,bytes)
-  console.log(`One solid · ${bytes.readUInt32LE(80)} triangles`)
 }

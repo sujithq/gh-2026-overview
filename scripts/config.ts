@@ -33,6 +33,8 @@ export function validate(input: unknown) {
   if (!parsed.success) throw Error(`Invalid skyline.config.json: ${parsed.error.issues.map(
     i => `${i.path.join('.') || 'root'} (${i.code})`).join(', ')}`)
   const config = parsed.data
+  if (config.narrator.engine === 'kokoro' && !['en-US','en-GB'].includes(config.narrator.locale))
+    throw Error('Kokoro supports en-US and en-GB for this English script')
   const ids = new Set<string>()
   config.exclude = config.exclude.map(name=>shortName(name,config.username))
   const repos = new Set(config.exclude)
@@ -61,7 +63,6 @@ export function readJSON(file: string): unknown {
 }
 export const config = validate(readJSON('skyline.config.json'))
 export const slug = `${config.username}-${config.year}`
-export const freezeDate = `${config.year+1}-01-01`
 export const frozen = `fixtures/${slug}.final.json`
 export const current = `public/data/${slug}.json`
 export const dayCount = (year: number) => (Date.UTC(year+1,0,1)-Date.UTC(year,0,1))/86400000

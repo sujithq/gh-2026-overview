@@ -1,5 +1,5 @@
 import { existsSync } from 'node:fs'
-import { config, current, dayCount, freezeDate, frozen } from './config.ts'
+import { config, current, dayCount, frozen } from './config.ts'
 
 export function schedule(year: number, date: string, scheduled: boolean, hasFreeze: boolean) {
   const end = `${year+1}-01-01`
@@ -15,7 +15,7 @@ if (import.meta.main) {
     console.log(`freeze=${mode==='freeze'}`)
     console.log(`snapshot=${current}`)
     console.log(`target=${frozen}`)
-    console.log(`date=${freezeDate}`)
+    console.log(`date=${config.year+1}-01-01`)
     console.log(`days=${dayCount(config.year)}`)
   }
 }

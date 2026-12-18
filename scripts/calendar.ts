@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs'
 import { z } from 'zod'
 import { type Config, config, current, dayCount, frozen, readJSON, shortName, slug } from './config.ts'
 
@@ -34,14 +34,10 @@ export function prepareCalendar() {
   const data = checkedSnapshot(readJSON(source),config)
   const names = new Set(data.days.flatMap(d=>Object.keys(d.repos)))
   const { username, displayName, year, featured, districts } = config
-  rmSync('.skyline/public',{recursive:true,force:true})
-  mkdirSync('.skyline/public/data',{recursive:true})
+  mkdirSync('.skyline',{recursive:true})
   writeFileSync('.skyline/settings.json',JSON.stringify({
     username, displayName:displayName ?? username, year, featured,
     districts:districts.map(d=>({...d,repos:d.repos.filter(name=>names.has(name))})),
   }))
-  writeFileSync(`.skyline/public/data/${year}.json`,JSON.stringify(data))
   return data
 }
-
-if (import.meta.main) prepareCalendar()
