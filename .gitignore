@@ -3,3 +3,4 @@ dist/
 .voice/
 test-results/
 public/data/2026.json
+public/*.stl

@@ -3,19 +3,25 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "engines": { "node": "24.x" },
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "data": "node scripts/fetch-data.ts",
-    "start": "vite",
-    "build": "tsc --noEmit && vite build",
-    "test": "vitest run tests/film.test.ts",
+    "stl": "node scripts/stl.ts",
+    "start": "npm run stl && vite",
+    "build": "tsc --noEmit && npm run stl && vite build",
+    "test": "vitest run tests/film.test.ts tests/stl.test.ts",
     "review": "playwright test"
   },
-  "dependencies": { "three": "^0.180.0" },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
   "devDependencies": {
     "@playwright/test": "^1.56.1",
     "@types/node": "^24.0.0",
     "@types/three": "^0.180.0",
+    "manifold-3d": "^4.0.0",
     "typescript": "~5.9.3",
     "vite": "^7.3.8",
     "vitest": "^4.0.0"
