@@ -10,7 +10,7 @@ test('play every shot, branch, answer and explore', async ({page},testInfo) => {
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()) })
   const capture = async (name:string) => {
     await expect(page.locator('#error')).toBeHidden()
-    await page.screenshot({ path:testInfo.outputPath(`${name}.png`) })
+    await page.screenshot({ path:testInfo.outputPath(`${name}.png`), animations:'disabled' })
   }
   await page.goto('./')
   await expect(page.locator('#runtime')).not.toBeEmpty()
