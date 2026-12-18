@@ -8,10 +8,11 @@
   },
   "scripts": {
     "data": "node scripts/fetch-data.ts",
-    "stl": "node scripts/stl.ts",
-    "start": "npm run stl && vite",
-    "build": "tsc --noEmit && npm run stl && vite build",
-    "test": "vitest run tests/film.test.ts tests/stl.test.ts",
+    "stl": "node scripts/calendar.ts && node scripts/stl.ts",
+    "stage": "node scripts/calendar.ts && node scripts/stl.ts && node scripts/narration.ts",
+    "start": "npm run stage && vite",
+    "build": "npm run stage && tsc --noEmit && vite build",
+    "test": "npm run stage && vitest run --dir tests .test.ts",
     "review": "npm run build && playwright test"
   },
   "dependencies": {

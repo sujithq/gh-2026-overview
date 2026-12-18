@@ -4,7 +4,7 @@ import { skyline } from '../scripts/stl'
 import { transform } from '../src/data'
 
 it('exports one closed oriented shell with the measured envelope and raised face', async () => {
-  const bytes = await skyline(transform(JSON.parse(readFileSync('fixtures/2026.sample.json','utf8'))))
+  const bytes = await skyline(transform(JSON.parse(readFileSync('fixtures/sujithq-2026.sample.json','utf8'))))
   const count = bytes.readUInt32LE(80)
   expect(count).toBeGreaterThan(4000)
   expect(count).toBeLessThan(100000)

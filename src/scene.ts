@@ -1,10 +1,10 @@
 import * as T from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import type { Shot } from '../story/timeline'
-import { districts } from './config/districts'
-import type { City } from './data'
+import { districts, modelName } from './config/districts'
+import { type City, printWidth } from './data'
 
-export const modelURL = `${import.meta.env.BASE_URL}sujithq-2026-github-skyline.stl`
+export const modelURL = `${import.meta.env.BASE_URL}${modelName}`
 
 export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: number) => void) {
   const context = canvas.getContext('webgl2', { alpha: true, antialias: true })
@@ -58,7 +58,7 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
   }))
   const plates = mesh(basic()), caps = mesh(basic()), beams = mesh(basic()), lights = mesh(basic())
   const base = new T.Mesh(box, new T.MeshBasicMaterial({ color: '#0e1c32' }))
-  base.scale.set(53.45,.36,7.45)
+  base.scale.set(city.weeks.length+.45,.36,7.45)
   base.position.y = -.235
   streets.add(base)
   const key = new T.DirectionalLight(0xffedd2,2.6)
@@ -70,7 +70,7 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
   function preparePrint() {
     return loading ??= import('three/addons/loaders/STLLoader.js').then(async ({ STLLoader }) => {
       const geometry = await new STLLoader().loadAsync(modelURL)
-      geometry.translate(-71.25,-14.25,0).rotateX(-Math.PI/2)
+      geometry.translate(-printWidth(city)/2,-14.25,0).rotateX(-Math.PI/2)
       print = new T.Mesh(geometry,new T.MeshStandardMaterial({color:0xffdeb2,roughness:.72}))
       print.visible = false
       print.position.y = -.42
@@ -85,7 +85,7 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
   const reduced = matchMedia('(prefers-reduced-motion: reduce)')
   const tmp = new T.Object3D()
   const height = (n: number) => Math.sqrt(n) * .48
-  const xyz = city.days.map(d => new T.Vector3(d.week - 26, height(d.count), d.row - 3))
+  const xyz = city.days.map(d => new T.Vector3(d.week - (city.weeks.length-1)/2, height(d.count), d.row - 3))
   const path = new T.Line(new T.BufferGeometry().setFromPoints(
     xyz.slice(city.streak.start,city.streak.start+city.streak.length).map(p =>
       p.clone().add(new T.Vector3(0,.36,0)))),

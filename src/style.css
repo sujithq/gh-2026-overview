@@ -53,7 +53,9 @@ button[aria-pressed=true],summary { color:var(--gold) }
 #explore label { display:block; margin-top:10px }
 #explore input { background:#14253e; color:white; border:1px solid #496079; border-radius:6px; padding:6px }
 #flat { position:fixed; inset:36% 4% 24%; overflow:auto; background:#09142a }
-#flat>div { display:grid; grid-template-columns:repeat(53,minmax(9px,1fr)); gap:2px }
+#flat>div { display:grid; gap:2px }
+#owner,#label,#chapter,#question button { overflow-wrap:anywhere }
+#owner { display:inline-block; max-width:80vw; vertical-align:bottom }
 #flat button { aspect-ratio:1; border:0; padding:0; border-radius:2px; margin:0 }
 #flat .lit { outline:2px solid white }
 table { width:100%; font-size:.85rem; text-align:left }

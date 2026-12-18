@@ -49,3 +49,4 @@ export function transform(snapshot: { asOf: string; days: Sample[] }) {
     districtPeaks: totals.map((_, index) => rank(days.map(d => d.counts[index]))[0]) }
 }
 export type City = ReturnType<typeof transform>
+export const printWidth = (city: City) => 10 + city.weeks.length * 2.5
