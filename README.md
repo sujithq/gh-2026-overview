@@ -1,5 +1,7 @@
 # Skyline 2026 — The City of Commits
 
+[Play Skyline 2026](https://quintelier.dev/gh-2026-overview/) · [Download the printable skyline](https://quintelier.dev/gh-2026-overview/sujithq-2026-github-skyline.stl)
+
 A 3:32 interactive film of [Sujith Quintelier's](https://github.com/sujithq) GitHub year, plus time spent at three decisions. [Watch the Harper cold open with sound](docs/cold-open.mp4).
 
 Voice auditions (same script, no score): [Harper](docs/voice-audition/en-US-Harper.mp3) · [Sage](docs/voice-audition/en-US-Sage.mp3) · [Harry](docs/voice-audition/en-GB-Harry.mp3) · [Kokoro Heart](docs/voice-audition/kokoro-af-heart.mp3).
@@ -50,8 +52,8 @@ The recording uses `en-US-Harper:MAI-Voice-2.1` with `narrator` style. The SDK r
 
 Measured the [2024 reference](https://github.com/sujithq/sujithq/blob/master/sujithq-2024-github-skyline.stl) (Git blob `4e3ddbff8fd519c8e5a0b012750fd289fbd35488`): 322,884 facets, XYZ bounds `(0,-1,-10)` to `(142.5,27.5,25)`. The base is 142.5 × 27.5 × 10 mm, lettering projects 1 mm and the tallest roof rises 25 mm. The complete envelope is **142.5 × 28.5 × 35 mm**. The 2026 model translates the bottom to Z=0 and matches that envelope and 2.5 mm pitch. Active plots rise `2.5 + 22.5 × sqrt(count / peak)` mm; this matches the peak, not an inferred historical count formula. The 2.1 mm towers have 0.4 mm separation. Manifold unions the towers, base and raised `sujithq 2026` lettering. Tests check the binary's dimensions, paired directed edges, triangle count and connected shell.
 
-## Publishing after approval
+## GitHub Pages
 
-The Pages target is `https://sujithq.github.io/gh-2026-overview/` (not a deployment confirmation). Select GitHub Actions as the Pages source before publishing. PR checks use the offline fixture. On main, Pages builds fetch the calendar with the workflow token, run tests and build the site. The schedule refreshes at 05:23 UTC each December night through 1 January 2027. Later scheduled runs skip publication. Only the final freeze job needs contents write access: it creates `fixtures/2026.final.json` once on main without overwriting an existing file. If branch protection blocks it, review the `final-calendar` artifact and add it under that name through the normal review process. Subsequent builds require the frozen snapshot and never silently refetch the year.
+GitHub Actions publishes the film under `/gh-2026-overview/` on the account's custom domain. PR checks use the offline fixture. On main, Pages builds fetch the calendar with the workflow token, run tests and build the site. The schedule refreshes at 05:23 UTC each December night through 1 January 2027. Later scheduled runs skip publication. Only the final freeze job needs contents write access: it creates `fixtures/2026.final.json` once on main without overwriting an existing file. If branch protection blocks it, review the `final-calendar` artifact and add it under that name through the normal review process. Subsequent builds require the frozen snapshot and never silently refetch the year.
 
 Inspired by Jan Helin's [A Very Fusion Christmas](https://github.com/jfhelin/a-very-fusion-christmas), especially the rhythm of camera landings and interactive pauses. See [notices](NOTICES.md).
