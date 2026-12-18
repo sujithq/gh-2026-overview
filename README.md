@@ -1,6 +1,8 @@
 # Skyline 2026 — The City of Commits
 
-A 3:27 interactive rough cut of [Sujith Quintelier's](https://github.com/sujithq) GitHub year, plus time spent at three decisions. [Cold open with sound](docs/cold-open.mp4) · [Kokoro audition](docs/voice-audition/kokoro-af-heart.mp3).
+A 3:27 interactive rough cut of [Sujith Quintelier's](https://github.com/sujithq) GitHub year, plus time spent at three decisions. [Cold open with sound](docs/cold-open.mp4).
+
+Voice auditions (same script, no score): [Harper](docs/voice-audition/en-US-Harper.mp3) · [Sage](docs/voice-audition/en-US-Sage.mp3) · [Harry](docs/voice-audition/en-GB-Harry.mp3) · [Kokoro Heart](docs/voice-audition/kokoro-af-heart.mp3).
 
 Use Node 24. Run `npm ci` then `npm start` and open the printed URL, including `/gh-2026-overview/`. The build is static and self-contained. WebGL 2 renders the towers; browsers without it get a heatmap and table. Audio only starts on interaction.
 
@@ -26,6 +28,17 @@ gh release download model-files-v1.0 -R thewh1teagle/kokoro-onnx -p kokoro-v1.0.
 
 Phrase boundaries are measured from generated samples in `story/timing.json`. `npm test` checks the fixture and timeline; `npm run build` type-checks and bundles. `npx playwright install chromium` then `npm run review` plays both routes in real time and saves screenshots in `test-results`. Set `EDGE=1` to use installed Edge instead.
 
-This is a local review build. No deployment, final voice, print model or profile update yet. An MAI audition needs `AZURE_SPEECH_ENDPOINT` (custom domain), `AZURE_SPEECH_RESOURCE_ID` and Entra Speech User authorization. No keys. Don't generate audio in CI.
+## MAI audition only
+
+Use a signed-in Azure CLI identity with Cognitive Services Speech User access. Set `AZURE_SPEECH_ENDPOINT` (custom-domain HTTPS origin) and `AZURE_SPEECH_RESOURCE_ID` only in the current process. No keys. The following commands use billable synthesis. Run the one-sentence probe first; on 401/403 stop and check the tenant, domain, role propagation and network access.
+
+```powershell
+.\.voice\Scripts\python -m pip install azure-identity requests
+.\.voice\Scripts\python tools\narration\smoke-test.py
+# Only after the probe succeeds, to replace the three MAI samples:
+.\.voice\Scripts\python tools\narration\smoke-test.py --audition
+```
+
+This is a local review build. No deployment, final voice, print model or profile update yet. Don't generate audio in CI.
 
 Inspired by Jan Helin's [A Very Fusion Christmas](https://github.com/jfhelin/a-very-fusion-christmas), especially the rhythm of camera landings and interactive pauses. See [notices](NOTICES.md).
