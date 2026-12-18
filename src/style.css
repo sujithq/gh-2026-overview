@@ -1,0 +1,98 @@
+:root { color-scheme: dark; font: 16px/1.45 'Segoe UI',system-ui,sans-serif; color:#f7f7ef; --gold:#ffd688; --sky:#315479 }
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+body { margin:0; overflow:hidden; background: #071021; height:100dvh }
+body::before { content:""; position:fixed; inset:0; background:radial-gradient(ellipse at 68% 43%,var(--sky),transparent 57%),linear-gradient(#060f23,#152744 60%,#040b18) }
+body[data-season="1"] { --sky:#226671 }
+body[data-season="2"] { --sky:#735055 }
+body[data-season="3"] { --sky:#543f6f }
+body[data-season="night"] { --sky:#172b54 }
+canvas { position:fixed; inset:0; width:100%; height:100%; touch-action:none }
+body:not([data-mode])::after { content:""; position:fixed; inset:0; background:linear-gradient(90deg,#060e20 0%,#071121da 27%,transparent 69%); pointer-events:none }
+header, main, section, nav, #caption, #error { position:fixed; z-index:1 }
+header { top:4.4vh; left:5vw; right:5vw; display:flex; justify-content:space-between; align-items:center; pointer-events:none }
+b { display:flex; align-items:center; gap:9px; font-size:.88rem; letter-spacing:.2em }
+i { width:4px; height:21px; margin:0 17px 0 7px; background:var(--gold); box-shadow:-7px 6px var(--gold),7px 3px var(--gold),14px 9px var(--gold); transform:translateY(-4px) }
+small { font:600 .72rem/1.5 Consolas,monospace; letter-spacing:.13em; color:var(--gold); text-transform:uppercase }
+#date, #runtime { color:#c0cfe0; font-weight:400 }
+em { color:var(--gold) }
+b em { font-style:normal }
+main { left:7vw; top:51%; transform:translateY(-50%) }
+h1,h2 { font:normal clamp(70px,8.6vw,152px)/.95 Georgia,serif; letter-spacing:-.057em; margin:.23em 0 }
+h2 { font-size:clamp(30px,3vw,58px); letter-spacing:-.035em; line-height:1.08 }
+p { margin:1.5em 0; color:#d0dcea; white-space:pre-line }
+main p { font-size:clamp(16px,1.36vw,22px) }
+button,summary { color:inherit; font-family:inherit; font-size:.93rem; font-weight:600; cursor:pointer }
+button { border:1px solid #b5d5ff50; border-radius:30px; padding:13px 21px; background:#122039cf; margin:4px 3px }
+button:hover, button:focus-visible { background:#294562; outline:2px solid #f8deac }
+.primary { background:var(--gold); color:#152035; margin-left:0 }
+.primary:hover,.primary:focus-visible { background:#ffebbf }
+#runtime { display:block; margin-top:22px; font-size:.66rem; white-space:pre }
+#title { top:13vh; left:5vw; max-width:90vw; text-shadow:0 2px 10px #020815; pointer-events:none }
+#detail { color:#f4f6ff; overflow-wrap:anywhere }
+body[data-mode=film]::after { content:""; position:fixed; inset:0; background:radial-gradient(ellipse 53% 42% at 8% 12%,#061024db,transparent); pointer-events:none }
+nav { bottom:max(3vh,env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%); background:#071124ed; border:1px solid #bbccee40; border-radius:28px; padding:5px 10px; display:flex; align-items:center }
+nav button { padding:9px 13px; background:transparent; border:0; margin:0; white-space:nowrap }
+button[aria-pressed=true],summary { color:var(--gold) }
+#track { position:absolute; left:6%; right:6%; top:-7px; height:2px; background:linear-gradient(90deg,var(--gold) var(--progress),#c9ddff40 var(--progress)) }
+#caption { bottom:calc(4vh + 65px); left:50%; transform:translateX(-50%); text-align:center; background:#020919e8; font-size:clamp(17px,1.55vw,26px); padding:.38em .85em; border-radius:10px; width:max-content; max-width:min(92vw,46em); text-wrap:balance }
+.panel,#error { border:1px solid #b5d5ff45; background:#071124f5; box-shadow:0 12px 60px #0006; border-radius:20px; padding:24px; overflow:auto; max-height:70dvh }
+#question,#help,#error { z-index:3; left:50%; top:47%; transform:translate(-50%,-50%); width:min(92vw,660px); text-align:center }
+#question h2 { margin-bottom:.6em }
+#question>button { background:none; border:0; color:#c7d3dd }
+#explore,#info { left:4vw; top:12%; width:min(340px,92vw); font-size:.86rem; padding:18px }
+#explore h2 { font-size:27px }
+#explore p { margin:8px 0; overflow-wrap:anywhere }
+#explore details { margin:10px 0 }
+#explore button { padding:6px 10px; font-size:.8rem }
+.off { text-decoration:line-through; color:#bdc9da!important; background:#0b1628 }
+#flat .off { opacity:.08!important; pointer-events:none }
+#info { left:auto; right:4vw; white-space:pre-line; overflow-wrap:anywhere; pointer-events:none }
+#download { position:fixed; z-index:2; bottom:calc(4vh + 64px); left:50%; transform:translateX(-50%); padding:11px 22px; color:#111c32; font-weight:650; border-radius:24px; text-decoration:none; background:var(--gold); white-space:nowrap }
+#download:focus-visible,input:focus-visible { outline:3px solid #79d9ff; outline-offset:4px }
+#explore label { display:block; margin-top:10px }
+#explore input { background:#14253e; color:white; border:1px solid #496079; border-radius:6px; padding:6px }
+#flat { position:fixed; inset:36% 4% 24%; overflow:auto; background:#09142a }
+#flat>div { display:grid; grid-template-columns:repeat(53,minmax(9px,1fr)); gap:2px }
+#flat button { aspect-ratio:1; border:0; padding:0; border-radius:2px; margin:0 }
+#flat .lit { outline:2px solid white }
+table { width:100%; font-size:.85rem; text-align:left }
+body:not([data-mode]) #flat { left:50% }
+@media(max-width:760px) {
+  header { top:3vh }
+  b { font-size:.73rem; gap:5px }
+  small,#runtime { font-size:.61rem; letter-spacing:.07em }
+  main { top:auto; bottom:6vh; transform:none }
+  h1 { font-size:clamp(54px,15vw,84px) }
+  main p { margin:1em 0; font-size:15px }
+  main button { padding:12px 15px; font-size:.85rem }
+  body:not([data-mode])::after { background:linear-gradient(0deg,#060e20 0%,#071121ec 28%,transparent 72%) }
+  nav { padding:4px; max-width:99vw }
+  nav button { padding:11px 1.9vw; font-size:clamp(11px,3.2vw,14px) }
+  #title,#explore { top:9vh }
+  #info { top:auto; bottom:calc(4vh + 120px); max-height:20vh }
+  #explore { max-height:calc(87dvh - 145px); padding:12px }
+  #explore:has(details[open]) { width:92vw }
+  #explore:has(details[open]) ~ #help:not([hidden]) { z-index:4 }
+  .panel { padding:15px }
+  #question button { font-size:.87rem }
+  body:not([data-mode]) #flat { inset:10% 4% 55% }
+}
+@media(prefers-reduced-motion: no-preference) {
+  #title { animation:land .35s ease-out }
+  .panel:not(#info) { animation:land .2s ease-out }
+  @keyframes land { from { opacity:0 } to { opacity:1 } }
+}
+@media(pointer:coarse) {
+  nav button, #explore button, summary { min-height:44px }
+  summary { display:list-item; padding-top:10px }
+}
+@media(max-height:540px) {
+  main { bottom:5vh; top:auto; transform:none }
+  h1 { font-size:13vh }
+  main p,#runtime { display:none }
+  #title { top:14vh }
+  #title h2 { font-size:24px }
+  #caption { bottom:64px; font-size:15px }
+  #question,#help { top:42%; max-height:65vh }
+}

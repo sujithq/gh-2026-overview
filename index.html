@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Skyline 2026 · The City of Commits</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <canvas aria-label="Three-dimensional contribution skyline"></canvas>
+  <div id="flat" hidden></div>
+  <header><b><i></i> SKYLINE <em>2026</em></b><small id="date"></small></header>
+  <main id="intro">
+    <small>SUJITH QUINTELIER &nbsp; / &nbsp; A GITHUB YEAR</small>
+    <h1>The City<br>of <em>Commits</em></h1>
+    <p>One tower for every day. A year of work,<br>told through the streets it built.</p>
+    <div><button id="start" class="primary">▶ &nbsp; Start film</button>
+      <button id="wander">Explore city ↗</button></div>
+    <small id="runtime"></small>
+  </main>
+  <section id="title" hidden><small id="chapter"></small><h2 id="label"></h2><div id="detail"></div></section>
+  <section id="question" class="panel" hidden aria-live="polite"></section>
+  <section id="info" class="panel" hidden aria-live="polite"></section>
+  <section id="explore" class="panel" hidden></section>
+  <section id="help" role="dialog" aria-modal="true" aria-label="Chapters and controls" class="panel" hidden></section>
+  <div id="caption" hidden aria-live="polite" aria-atomic="true"></div>
+  <a id="download" download hidden>Download STL ↓</a>
+  <nav hidden>
+    <div id="track"></div>
+    <button id="prev" aria-label="Previous chapter">◀</button>
+    <button id="pause">Pause</button>
+    <button id="next" aria-label="Next chapter">▶</button>
+    <button id="mute">Mute</button>
+    <button id="cc" aria-label="Captions">CC</button>
+    <button id="free">Explore</button>
+    <button id="menu" aria-label="Chapters and controls">?</button>
+  </nav>
+  <div id="error" role="alert" hidden></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

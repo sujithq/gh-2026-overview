@@ -1,0 +1,97 @@
+name: Refresh and publish Skyline
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 5 * 12 *'
+    - cron: '23 5 1 1 *'
+  workflow_dispatch:
+
+concurrency:
+  group: skyline-pages
+  cancel-in-progress: false
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    outputs:
+      freeze: ${{ steps.calendar.outputs.freeze }}
+      publish: ${{ steps.calendar.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: calendar
+        run: |
+          today=$(date -u +%F)
+          if [[ "$GITHUB_EVENT_NAME" == schedule && "$today" > 2027-01-01 ]]; then
+            exit 0
+          fi
+          if [[ "$today" > 2027-01-01 && ! -f fixtures/2026.final.json ]]; then
+            echo "::error::Missing 1 January snapshot. Restore the reviewed freeze before publishing."
+            exit 1
+          fi
+          if [[ "$today" == 2027-01-01 && ! -f fixtures/2026.final.json ]]; then
+            echo "freeze=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "publish=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.calendar.outputs.publish
+        with:
+          node-version: 24
+          cache: npm
+      - if: steps.calendar.outputs.publish
+        run: npm ci
+      - if: steps.calendar.outputs.publish
+        run: npm run data
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - if: steps.calendar.outputs.publish
+        run: npm test && npm run build
+      - uses: actions/upload-artifact@v4
+        if: steps.calendar.outputs.freeze
+        with:
+          name: final-calendar
+          path: public/data/2026.json
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.calendar.outputs.publish
+        with:
+          path: dist
+
+  freeze:
+    needs: build
+    if: needs.build.outputs.freeze == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: final-calendar
+      - name: Preserve the first successful year-end snapshot without overwriting it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          jq -e '.asOf == "2027-01-01" and (.days | length == 365)' 2026.json > /dev/null
+          gh api --silent --method PUT "repos/$GITHUB_REPOSITORY/contents/fixtures/2026.final.json" \
+            -f branch=main -f message="Freeze 2026 contribution calendar" -f content="$(base64 -w0 2026.json)"
+
+  deploy:
+    needs: [build, freeze]
+    if: >-
+      always() && needs.build.result == 'success' && needs.build.outputs.publish == 'true' &&
+      (needs.freeze.result == 'skipped' || needs.freeze.result == 'success')
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
