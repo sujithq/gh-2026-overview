@@ -1,0 +1,380 @@
+{
+  "first": {
+    "title": "New Year's Day",
+    "lines": [
+      {
+        "file": "first-0.mp3",
+        "duration": 6.255,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "It's New Year's Day."
+          },
+          {
+            "at": 1.431,
+            "text": "Before we look at the whole city, stay here a moment."
+          },
+          {
+            "at": 4.312,
+            "text": "This is a single day of work."
+          }
+        ]
+      },
+      {
+        "file": "first-1.mp3",
+        "duration": 7.427,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "Every contribution lifts the roof a little higher."
+          },
+          {
+            "at": 3.073,
+            "text": "Now step back, and watch what happens when tomorrow gets a plot of its own."
+          }
+        ]
+      }
+    ]
+  },
+  "map": {
+    "title": "The street plan",
+    "lines": [
+      {
+        "file": "map-0.mp3",
+        "duration": 7.791,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "Read the streets from left to right."
+          },
+          {
+            "at": 1.985,
+            "text": "Each block is a week."
+          },
+          {
+            "at": 3.565,
+            "text": "Walk across it, from Sunday through Saturday, and you're walking through time."
+          }
+        ]
+      },
+      {
+        "file": "map-1.mp3",
+        "duration": 7.748,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "The ground takes its colour from the work that led that day."
+          },
+          {
+            "at": 3.159,
+            "text": "Choose where we touch down first."
+          },
+          {
+            "at": 5.101,
+            "text": "We'll visit the other neighbourhoods on the way back."
+          }
+        ]
+      }
+    ]
+  },
+  "energy": {
+    "title": "Energy & Solar",
+    "lines": [
+      {
+        "file": "energy-0.mp3",
+        "duration": 9.093,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "Follow the gold."
+          },
+          {
+            "at": 1.409,
+            "text": "This is the energy district."
+          },
+          {
+            "at": 3.437,
+            "text": "The question behind it is a very local one."
+          },
+          {
+            "at": 6.276,
+            "text": "What happens to the power a home makes and uses?"
+          }
+        ]
+      },
+      {
+        "file": "energy-1.mp3",
+        "duration": 9.584,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "Look at the busiest day here."
+          },
+          {
+            "at": 1.793,
+            "text": "Then look beyond it."
+          },
+          {
+            "at": 3.309,
+            "text": "The interesting shape isn't just a tall building."
+          },
+          {
+            "at": 6.148,
+            "text": "It's the line of familiar roofs stretching away behind it."
+          }
+        ]
+      }
+    ]
+  },
+  "web": {
+    "title": "Personal & web",
+    "lines": [
+      {
+        "file": "web-0.mp3",
+        "duration": 6.957,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "The coral plots belong to the personal web."
+          },
+          {
+            "at": 2.583,
+            "text": "A profile, a place to publish, a trail of things learned along the way."
+          }
+        ]
+      },
+      {
+        "file": "web-1.mp3",
+        "duration": 9.199,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "Here, the personal web reaches its high point."
+          },
+          {
+            "at": 2.86,
+            "text": "The street doesn't belong to a single project, though."
+          },
+          {
+            "at": 5.976,
+            "text": "Open a tower later and you'll see who shares the address."
+          }
+        ]
+      }
+    ]
+  },
+  "platform": {
+    "title": "Copilot & platform engineering",
+    "lines": [
+      {
+        "file": "platform-0.mp3",
+        "duration": 5.976,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "Blue marks the workshops."
+          },
+          {
+            "at": 1.708,
+            "text": "This is where the tools used to build things become projects in their own right."
+          }
+        ]
+      },
+      {
+        "file": "platform-1.mp3",
+        "duration": 8.045,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "On this district's busiest day, look at the project in the lead."
+          },
+          {
+            "at": 3.735,
+            "text": "A small tool for switching models has a very visible place in the city."
+          }
+        ]
+      }
+    ]
+  },
+  "month": {
+    "title": "The calendar",
+    "lines": [
+      {
+        "file": "month-0.mp3",
+        "duration": 7.62,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "From up here, the colours start to run together."
+          },
+          {
+            "at": 2.753,
+            "text": "Try reading the silhouette instead."
+          },
+          {
+            "at": 4.824,
+            "text": "Which month do you think packed in the most activity?"
+          }
+        ]
+      },
+      {
+        "file": "month-1.mp3",
+        "duration": 5.912,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "Here's the answer."
+          },
+          {
+            "at": 1.409,
+            "text": "We added up every day in the month, not just the towers with lights on top."
+          }
+        ]
+      }
+    ]
+  },
+  "peak": {
+    "title": "A week in close-up",
+    "lines": [
+      {
+        "file": "peak-0.mp3",
+        "duration": 6.488,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "Now narrow the frame to the busiest week."
+          },
+          {
+            "at": 2.455,
+            "text": "Seen from the end of the street, each roof is a step in a short staircase."
+          }
+        ]
+      },
+      {
+        "file": "peak-1.mp3",
+        "duration": 7.683,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "And here's the tallest tower of the year."
+          },
+          {
+            "at": 2.135,
+            "text": "A bright point marks a monthly high, or a day that stands out across the entire skyline."
+          }
+        ]
+      }
+    ]
+  },
+  "streak": {
+    "title": "An unbroken line",
+    "lines": [
+      {
+        "file": "streak-0.mp3",
+        "duration": 7.897,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "Forget height for a moment."
+          },
+          {
+            "at": 1.729,
+            "text": "Look for a route through the city without an empty plot."
+          },
+          {
+            "at": 4.824,
+            "text": "Where does the longest unbroken stretch begin and end?"
+          }
+        ]
+      },
+      {
+        "file": "streak-1.mp3",
+        "duration": 7.172,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "Trace the lit path."
+          },
+          {
+            "at": 1.495,
+            "text": "A low roof counts just as much as a high one here."
+          },
+          {
+            "at": 4.653,
+            "text": "All that matters is coming back the next day."
+          }
+        ]
+      }
+    ]
+  },
+  "quiet": {
+    "title": "Room to breathe",
+    "lines": [
+      {
+        "file": "quiet-0.mp3",
+        "duration": 7.064,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "This is the quietest complete week on the map."
+          },
+          {
+            "at": 2.647,
+            "text": "Down here there's more sky between the buildings, and a little more room to breathe."
+          }
+        ]
+      },
+      {
+        "file": "quiet-1.mp3",
+        "duration": 7.448,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "A calendar can tell us when something happened."
+          },
+          {
+            "at": 2.497,
+            "text": "It can't tell us how long a problem took to solve, or when the idea first arrived."
+          }
+        ]
+      }
+    ]
+  },
+  "night": {
+    "title": "After dark",
+    "lines": [
+      {
+        "file": "night-0.mp3",
+        "duration": 6.211,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "At the December edge of the city, turn around."
+          },
+          {
+            "at": 2.732,
+            "text": "From here, the beginning of the year is a light in the distance."
+          }
+        ]
+      },
+      {
+        "file": "night-1.mp3",
+        "duration": 8.26,
+        "captions": [
+          {
+            "at": 0.0,
+            "text": "This is Sujith Quintelier's skyline."
+          },
+          {
+            "at": 2.519,
+            "text": "The streets are yours now."
+          },
+          {
+            "at": 4.269,
+            "text": "Pick a roof, follow a colour, or find your own way back to January."
+          }
+        ]
+      }
+    ]
+  }
+}
