@@ -172,7 +172,7 @@ export function scene(canvas: HTMLCanvasElement, city: City, inspect: (id: numbe
     },
     render(delta: number) {
       if (!orbit.enabled && progress < 1) {
-        progress = Math.min(1, progress + delta/1.85)
+        progress = Math.min(1, progress + delta/1.5)
         move()
       }
       if (snow.visible && !reduced.matches) snow.position.y = 6 - (6 - snow.position.y + delta*.45) % 6

@@ -44,12 +44,24 @@ export class Sound {
   }
 
   load(file: string) {
-    if (!this.cache.has(file)) this.cache.set(file, fetch(`${import.meta.env.BASE_URL}audio/${file}`)
-      .then(r => {
-        if (!r.ok) throw Error(`Missing narration: ${file}`)
-        return r.arrayBuffer()
-      }).then(b => this.context.decodeAudioData(b)))
+    if (!this.cache.has(file)) this.cache.set(file, this.decode(file))
     return this.cache.get(file)!
+  }
+
+  private async decode(file: string) {
+    const read = async (name: string) => {
+      const response = await fetch(`${import.meta.env.BASE_URL}audio/${name}`)
+      if (!response.ok) throw Error(`Missing narration: ${name}`)
+      return this.context.decodeAudioData(await response.arrayBuffer())
+    }
+    if (new Audio().canPlayType('audio/ogg; codecs="opus"')) {
+      try {
+        return await read(file.replace(/\.mp3$/, '.ogg'))
+      } catch (error) {
+        console.warn('Opus unavailable, using MP3', error)
+      }
+    }
+    return read(file)
   }
 
   play(buffer: AudioBuffer, at: number) {
@@ -57,8 +69,8 @@ export class Sound {
     this.voice.buffer = buffer
     this.voice.connect(this.master)
     this.voice.start(at)
-    this.score.gain.setTargetAtTime(.045, at-.15, .1)
-    this.score.gain.setTargetAtTime(.15, at+buffer.duration, .35)
+    this.score.gain.setTargetAtTime(.065, at-.18, .075)
+    this.score.gain.setTargetAtTime(.15, at+buffer.duration, .25)
   }
 
   stop() {

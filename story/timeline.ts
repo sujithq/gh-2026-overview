@@ -11,8 +11,8 @@ export type Shot = {
   detail: string
   accent?: number
 }
-export const landing = 2.1
-export const tail = 0.75
+export const landing = 1.7
+export const tail = 0.35
 export const duration = Object.values(timing).flatMap(c => c.lines)
   .reduce((seconds, l) => seconds + l.duration + landing + tail, 0)
 export const visits = { energy: 0, web: 5, platform: 4 }

@@ -4,33 +4,217 @@
     "lines": [
       {
         "file": "first-0.mp3",
-        "duration": 6.255,
+        "duration": 7.31,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.12,
             "text": "It's New Year's Day."
           },
           {
-            "at": 1.431,
+            "at": 1.82,
             "text": "Before we look at the whole city, stay here a moment."
           },
           {
-            "at": 4.312,
+            "at": 5.48,
             "text": "This is a single day of work."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.12,
+            "text": "It's"
+          },
+          {
+            "at": 0.42,
+            "text": "New"
+          },
+          {
+            "at": 0.64,
+            "text": "Year's"
+          },
+          {
+            "at": 0.96,
+            "text": "Day."
+          },
+          {
+            "at": 1.82,
+            "text": "Before"
+          },
+          {
+            "at": 2.24,
+            "text": "we"
+          },
+          {
+            "at": 2.36,
+            "text": "look"
+          },
+          {
+            "at": 2.56,
+            "text": "at"
+          },
+          {
+            "at": 2.64,
+            "text": "the"
+          },
+          {
+            "at": 2.78,
+            "text": "whole"
+          },
+          {
+            "at": 3.02,
+            "text": "city,"
+          },
+          {
+            "at": 3.72,
+            "text": "stay"
+          },
+          {
+            "at": 4.04,
+            "text": "here"
+          },
+          {
+            "at": 4.28,
+            "text": "a"
+          },
+          {
+            "at": 4.36,
+            "text": "moment."
+          },
+          {
+            "at": 5.48,
+            "text": "This"
+          },
+          {
+            "at": 5.82,
+            "text": "is"
+          },
+          {
+            "at": 5.96,
+            "text": "a"
+          },
+          {
+            "at": 6.06,
+            "text": "single"
+          },
+          {
+            "at": 6.44,
+            "text": "day"
+          },
+          {
+            "at": 6.7,
+            "text": "of"
+          },
+          {
+            "at": 6.86,
+            "text": "work."
           }
         ]
       },
       {
         "file": "first-1.mp3",
-        "duration": 7.427,
+        "duration": 7.356,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.02,
             "text": "Every contribution lifts the roof a little higher."
           },
           {
-            "at": 3.073,
+            "at": 2.98,
             "text": "Now step back, and watch what happens when tomorrow gets a plot of its own."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.02,
+            "text": "Every"
+          },
+          {
+            "at": 0.28,
+            "text": "contribution"
+          },
+          {
+            "at": 1.08,
+            "text": "lifts"
+          },
+          {
+            "at": 1.38,
+            "text": "the"
+          },
+          {
+            "at": 1.48,
+            "text": "roof"
+          },
+          {
+            "at": 1.82,
+            "text": "a"
+          },
+          {
+            "at": 1.9,
+            "text": "little"
+          },
+          {
+            "at": 2.16,
+            "text": "higher."
+          },
+          {
+            "at": 2.98,
+            "text": "Now"
+          },
+          {
+            "at": 3.16,
+            "text": "step"
+          },
+          {
+            "at": 3.46,
+            "text": "back,"
+          },
+          {
+            "at": 4.1,
+            "text": "and"
+          },
+          {
+            "at": 4.26,
+            "text": "watch"
+          },
+          {
+            "at": 4.52,
+            "text": "what"
+          },
+          {
+            "at": 4.68,
+            "text": "happens"
+          },
+          {
+            "at": 5.12,
+            "text": "when"
+          },
+          {
+            "at": 5.32,
+            "text": "tomorrow"
+          },
+          {
+            "at": 5.92,
+            "text": "gets"
+          },
+          {
+            "at": 6.14,
+            "text": "a"
+          },
+          {
+            "at": 6.22,
+            "text": "plot"
+          },
+          {
+            "at": 6.52,
+            "text": "of"
+          },
+          {
+            "at": 6.64,
+            "text": "its"
+          },
+          {
+            "at": 6.84,
+            "text": "own."
           }
         ]
       }
@@ -41,37 +225,245 @@
     "lines": [
       {
         "file": "map-0.mp3",
-        "duration": 7.791,
+        "duration": 8.06,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.04,
             "text": "Read the streets from left to right."
           },
           {
-            "at": 1.985,
+            "at": 2.18,
             "text": "Each block is a week."
           },
           {
-            "at": 3.565,
+            "at": 3.76,
             "text": "Walk across it, from Sunday through Saturday, and you're walking through time."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.04,
+            "text": "Read"
+          },
+          {
+            "at": 0.32,
+            "text": "the"
+          },
+          {
+            "at": 0.44,
+            "text": "streets"
+          },
+          {
+            "at": 0.82,
+            "text": "from"
+          },
+          {
+            "at": 1.02,
+            "text": "left"
+          },
+          {
+            "at": 1.34,
+            "text": "to"
+          },
+          {
+            "at": 1.5,
+            "text": "right."
+          },
+          {
+            "at": 2.18,
+            "text": "Each"
+          },
+          {
+            "at": 2.44,
+            "text": "block"
+          },
+          {
+            "at": 2.84,
+            "text": "is"
+          },
+          {
+            "at": 2.98,
+            "text": "a"
+          },
+          {
+            "at": 3.04,
+            "text": "week."
+          },
+          {
+            "at": 3.76,
+            "text": "Walk"
+          },
+          {
+            "at": 4.06,
+            "text": "across"
+          },
+          {
+            "at": 4.44,
+            "text": "it,"
+          },
+          {
+            "at": 4.72,
+            "text": "from"
+          },
+          {
+            "at": 4.98,
+            "text": "Sunday"
+          },
+          {
+            "at": 5.46,
+            "text": "through"
+          },
+          {
+            "at": 5.74,
+            "text": "Saturday,"
+          },
+          {
+            "at": 6.38,
+            "text": "and"
+          },
+          {
+            "at": 6.48,
+            "text": "you're"
+          },
+          {
+            "at": 6.7,
+            "text": "walking"
+          },
+          {
+            "at": 7.14,
+            "text": "through"
+          },
+          {
+            "at": 7.42,
+            "text": "time."
           }
         ]
       },
       {
         "file": "map-1.mp3",
-        "duration": 7.748,
+        "duration": 8.764,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.06,
             "text": "The ground takes its colour from the work that led that day."
           },
           {
-            "at": 3.159,
+            "at": 3.74,
             "text": "Choose where we touch down first."
           },
           {
-            "at": 5.101,
+            "at": 6.08,
             "text": "We'll visit the other neighbourhoods on the way back."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.06,
+            "text": "The"
+          },
+          {
+            "at": 0.2,
+            "text": "ground"
+          },
+          {
+            "at": 0.66,
+            "text": "takes"
+          },
+          {
+            "at": 0.98,
+            "text": "its"
+          },
+          {
+            "at": 1.16,
+            "text": "colour"
+          },
+          {
+            "at": 1.54,
+            "text": "from"
+          },
+          {
+            "at": 1.72,
+            "text": "the"
+          },
+          {
+            "at": 1.84,
+            "text": "work"
+          },
+          {
+            "at": 2.12,
+            "text": "that"
+          },
+          {
+            "at": 2.3,
+            "text": "led"
+          },
+          {
+            "at": 2.52,
+            "text": "that"
+          },
+          {
+            "at": 2.74,
+            "text": "day."
+          },
+          {
+            "at": 3.74,
+            "text": "Choose"
+          },
+          {
+            "at": 4.14,
+            "text": "where"
+          },
+          {
+            "at": 4.32,
+            "text": "we"
+          },
+          {
+            "at": 4.48,
+            "text": "touch"
+          },
+          {
+            "at": 4.78,
+            "text": "down"
+          },
+          {
+            "at": 5.1,
+            "text": "first."
+          },
+          {
+            "at": 6.08,
+            "text": "We'll"
+          },
+          {
+            "at": 6.32,
+            "text": "visit"
+          },
+          {
+            "at": 6.6,
+            "text": "the"
+          },
+          {
+            "at": 6.78,
+            "text": "other"
+          },
+          {
+            "at": 7.0,
+            "text": "neighbourhoods"
+          },
+          {
+            "at": 7.66,
+            "text": "on"
+          },
+          {
+            "at": 7.76,
+            "text": "the"
+          },
+          {
+            "at": 7.86,
+            "text": "way"
+          },
+          {
+            "at": 8.04,
+            "text": "back."
           }
         ]
       }
@@ -82,45 +474,269 @@
     "lines": [
       {
         "file": "energy-0.mp3",
-        "duration": 9.093,
+        "duration": 10.22,
         "captions": [
           {
             "at": 0.0,
             "text": "Follow the gold."
           },
           {
-            "at": 1.409,
+            "at": 1.54,
             "text": "This is the energy district."
           },
           {
-            "at": 3.437,
+            "at": 3.7,
             "text": "The question behind it is a very local one."
           },
           {
-            "at": 6.276,
+            "at": 6.84,
             "text": "What happens to the power a home makes and uses?"
+          }
+        ],
+        "words": [
+          {
+            "at": 0.0,
+            "text": "Follow"
+          },
+          {
+            "at": 0.4,
+            "text": "the"
+          },
+          {
+            "at": 0.52,
+            "text": "gold."
+          },
+          {
+            "at": 1.54,
+            "text": "This"
+          },
+          {
+            "at": 1.92,
+            "text": "is"
+          },
+          {
+            "at": 2.02,
+            "text": "the"
+          },
+          {
+            "at": 2.18,
+            "text": "energy"
+          },
+          {
+            "at": 2.56,
+            "text": "district."
+          },
+          {
+            "at": 3.7,
+            "text": "The"
+          },
+          {
+            "at": 3.86,
+            "text": "question"
+          },
+          {
+            "at": 4.32,
+            "text": "behind"
+          },
+          {
+            "at": 4.78,
+            "text": "it"
+          },
+          {
+            "at": 5.06,
+            "text": "is"
+          },
+          {
+            "at": 5.22,
+            "text": "a"
+          },
+          {
+            "at": 5.3,
+            "text": "very"
+          },
+          {
+            "at": 5.66,
+            "text": "local"
+          },
+          {
+            "at": 6.12,
+            "text": "one."
+          },
+          {
+            "at": 6.84,
+            "text": "What"
+          },
+          {
+            "at": 7.08,
+            "text": "happens"
+          },
+          {
+            "at": 7.56,
+            "text": "to"
+          },
+          {
+            "at": 7.72,
+            "text": "the"
+          },
+          {
+            "at": 7.84,
+            "text": "power"
+          },
+          {
+            "at": 8.34,
+            "text": "a"
+          },
+          {
+            "at": 8.44,
+            "text": "home"
+          },
+          {
+            "at": 8.74,
+            "text": "makes"
+          },
+          {
+            "at": 9.24,
+            "text": "and"
+          },
+          {
+            "at": 9.46,
+            "text": "uses?"
           }
         ]
       },
       {
         "file": "energy-1.mp3",
-        "duration": 9.584,
+        "duration": 10.012,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.1,
             "text": "Look at the busiest day here."
           },
           {
-            "at": 1.793,
+            "at": 2.12,
             "text": "Then look beyond it."
           },
           {
-            "at": 3.309,
+            "at": 3.9,
             "text": "The interesting shape isn't just a tall building."
           },
           {
-            "at": 6.148,
+            "at": 6.7,
             "text": "It's the line of familiar roofs stretching away behind it."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.1,
+            "text": "Look"
+          },
+          {
+            "at": 0.38,
+            "text": "at"
+          },
+          {
+            "at": 0.46,
+            "text": "the"
+          },
+          {
+            "at": 0.6,
+            "text": "busiest"
+          },
+          {
+            "at": 1.0,
+            "text": "day"
+          },
+          {
+            "at": 1.24,
+            "text": "here."
+          },
+          {
+            "at": 2.12,
+            "text": "Then"
+          },
+          {
+            "at": 2.48,
+            "text": "look"
+          },
+          {
+            "at": 2.74,
+            "text": "beyond"
+          },
+          {
+            "at": 3.12,
+            "text": "it."
+          },
+          {
+            "at": 3.9,
+            "text": "The"
+          },
+          {
+            "at": 4.08,
+            "text": "interesting"
+          },
+          {
+            "at": 4.62,
+            "text": "shape"
+          },
+          {
+            "at": 5.04,
+            "text": "isn't"
+          },
+          {
+            "at": 5.28,
+            "text": "just"
+          },
+          {
+            "at": 5.54,
+            "text": "a"
+          },
+          {
+            "at": 5.62,
+            "text": "tall"
+          },
+          {
+            "at": 5.9,
+            "text": "building."
+          },
+          {
+            "at": 6.7,
+            "text": "It's"
+          },
+          {
+            "at": 6.88,
+            "text": "the"
+          },
+          {
+            "at": 7.04,
+            "text": "line"
+          },
+          {
+            "at": 7.4,
+            "text": "of"
+          },
+          {
+            "at": 7.56,
+            "text": "familiar"
+          },
+          {
+            "at": 8.04,
+            "text": "roofs"
+          },
+          {
+            "at": 8.4,
+            "text": "stretching"
+          },
+          {
+            "at": 8.86,
+            "text": "away"
+          },
+          {
+            "at": 9.18,
+            "text": "behind"
+          },
+          {
+            "at": 9.62,
+            "text": "it."
           }
         ]
       }
@@ -131,33 +747,237 @@
     "lines": [
       {
         "file": "web-0.mp3",
-        "duration": 6.957,
+        "duration": 7.692,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.02,
             "text": "The coral plots belong to the personal web."
           },
           {
-            "at": 2.583,
+            "at": 3.0,
             "text": "A profile, a place to publish, a trail of things learned along the way."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.02,
+            "text": "The"
+          },
+          {
+            "at": 0.18,
+            "text": "coral"
+          },
+          {
+            "at": 0.5,
+            "text": "plots"
+          },
+          {
+            "at": 0.88,
+            "text": "belong"
+          },
+          {
+            "at": 1.28,
+            "text": "to"
+          },
+          {
+            "at": 1.38,
+            "text": "the"
+          },
+          {
+            "at": 1.52,
+            "text": "personal"
+          },
+          {
+            "at": 1.98,
+            "text": "web."
+          },
+          {
+            "at": 3.0,
+            "text": "A"
+          },
+          {
+            "at": 3.1,
+            "text": "profile,"
+          },
+          {
+            "at": 4.1,
+            "text": "a"
+          },
+          {
+            "at": 4.2,
+            "text": "place"
+          },
+          {
+            "at": 4.52,
+            "text": "to"
+          },
+          {
+            "at": 4.68,
+            "text": "publish,"
+          },
+          {
+            "at": 5.52,
+            "text": "a"
+          },
+          {
+            "at": 5.66,
+            "text": "trail"
+          },
+          {
+            "at": 6.0,
+            "text": "of"
+          },
+          {
+            "at": 6.1,
+            "text": "things"
+          },
+          {
+            "at": 6.4,
+            "text": "learned"
+          },
+          {
+            "at": 6.72,
+            "text": "along"
+          },
+          {
+            "at": 6.98,
+            "text": "the"
+          },
+          {
+            "at": 7.1,
+            "text": "way."
           }
         ]
       },
       {
         "file": "web-1.mp3",
-        "duration": 9.199,
+        "duration": 9.1,
         "captions": [
           {
             "at": 0.0,
             "text": "Here, the personal web reaches its high point."
           },
           {
-            "at": 2.86,
+            "at": 2.74,
             "text": "The street doesn't belong to a single project, though."
           },
           {
-            "at": 5.976,
+            "at": 5.84,
             "text": "Open a tower later and you'll see who shares the address."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.0,
+            "text": "Here,"
+          },
+          {
+            "at": 0.38,
+            "text": "the"
+          },
+          {
+            "at": 0.52,
+            "text": "personal"
+          },
+          {
+            "at": 0.94,
+            "text": "web"
+          },
+          {
+            "at": 1.22,
+            "text": "reaches"
+          },
+          {
+            "at": 1.58,
+            "text": "its"
+          },
+          {
+            "at": 1.74,
+            "text": "high"
+          },
+          {
+            "at": 2.0,
+            "text": "point."
+          },
+          {
+            "at": 2.74,
+            "text": "The"
+          },
+          {
+            "at": 2.9,
+            "text": "street"
+          },
+          {
+            "at": 3.26,
+            "text": "doesn't"
+          },
+          {
+            "at": 3.56,
+            "text": "belong"
+          },
+          {
+            "at": 4.0,
+            "text": "to"
+          },
+          {
+            "at": 4.14,
+            "text": "a"
+          },
+          {
+            "at": 4.22,
+            "text": "single"
+          },
+          {
+            "at": 4.54,
+            "text": "project,"
+          },
+          {
+            "at": 5.0,
+            "text": "though."
+          },
+          {
+            "at": 5.84,
+            "text": "Open"
+          },
+          {
+            "at": 6.08,
+            "text": "a"
+          },
+          {
+            "at": 6.16,
+            "text": "tower"
+          },
+          {
+            "at": 6.52,
+            "text": "later"
+          },
+          {
+            "at": 7.0,
+            "text": "and"
+          },
+          {
+            "at": 7.1,
+            "text": "you'll"
+          },
+          {
+            "at": 7.36,
+            "text": "see"
+          },
+          {
+            "at": 7.64,
+            "text": "who"
+          },
+          {
+            "at": 7.86,
+            "text": "shares"
+          },
+          {
+            "at": 8.2,
+            "text": "the"
+          },
+          {
+            "at": 8.32,
+            "text": "address."
           }
         ]
       }
@@ -168,29 +988,213 @@
     "lines": [
       {
         "file": "platform-0.mp3",
-        "duration": 5.976,
+        "duration": 6.702,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.02,
             "text": "Blue marks the workshops."
           },
           {
-            "at": 1.708,
+            "at": 2.16,
             "text": "This is where the tools used to build things become projects in their own right."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.02,
+            "text": "Blue"
+          },
+          {
+            "at": 0.52,
+            "text": "marks"
+          },
+          {
+            "at": 0.86,
+            "text": "the"
+          },
+          {
+            "at": 0.98,
+            "text": "workshops."
+          },
+          {
+            "at": 2.16,
+            "text": "This"
+          },
+          {
+            "at": 2.44,
+            "text": "is"
+          },
+          {
+            "at": 2.54,
+            "text": "where"
+          },
+          {
+            "at": 2.72,
+            "text": "the"
+          },
+          {
+            "at": 2.86,
+            "text": "tools"
+          },
+          {
+            "at": 3.4,
+            "text": "used"
+          },
+          {
+            "at": 3.64,
+            "text": "to"
+          },
+          {
+            "at": 3.76,
+            "text": "build"
+          },
+          {
+            "at": 4.08,
+            "text": "things"
+          },
+          {
+            "at": 4.54,
+            "text": "become"
+          },
+          {
+            "at": 4.92,
+            "text": "projects"
+          },
+          {
+            "at": 5.6,
+            "text": "in"
+          },
+          {
+            "at": 5.7,
+            "text": "their"
+          },
+          {
+            "at": 5.98,
+            "text": "own"
+          },
+          {
+            "at": 6.22,
+            "text": "right."
           }
         ]
       },
       {
         "file": "platform-1.mp3",
-        "duration": 8.045,
+        "duration": 9.18,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.12,
             "text": "On this district's busiest day, look at the project in the lead."
           },
           {
-            "at": 3.735,
+            "at": 4.72,
             "text": "A small tool for switching models has a very visible place in the city."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.12,
+            "text": "On"
+          },
+          {
+            "at": 0.24,
+            "text": "this"
+          },
+          {
+            "at": 0.46,
+            "text": "district's"
+          },
+          {
+            "at": 1.06,
+            "text": "busiest"
+          },
+          {
+            "at": 1.54,
+            "text": "day,"
+          },
+          {
+            "at": 2.38,
+            "text": "look"
+          },
+          {
+            "at": 2.62,
+            "text": "at"
+          },
+          {
+            "at": 2.72,
+            "text": "the"
+          },
+          {
+            "at": 2.84,
+            "text": "project"
+          },
+          {
+            "at": 3.38,
+            "text": "in"
+          },
+          {
+            "at": 3.46,
+            "text": "the"
+          },
+          {
+            "at": 3.6,
+            "text": "lead."
+          },
+          {
+            "at": 4.72,
+            "text": "A"
+          },
+          {
+            "at": 4.82,
+            "text": "small"
+          },
+          {
+            "at": 5.28,
+            "text": "tool"
+          },
+          {
+            "at": 5.64,
+            "text": "for"
+          },
+          {
+            "at": 5.82,
+            "text": "switching"
+          },
+          {
+            "at": 6.22,
+            "text": "models"
+          },
+          {
+            "at": 6.8,
+            "text": "has"
+          },
+          {
+            "at": 7.02,
+            "text": "a"
+          },
+          {
+            "at": 7.14,
+            "text": "very"
+          },
+          {
+            "at": 7.48,
+            "text": "visible"
+          },
+          {
+            "at": 7.88,
+            "text": "place"
+          },
+          {
+            "at": 8.3,
+            "text": "in"
+          },
+          {
+            "at": 8.38,
+            "text": "the"
+          },
+          {
+            "at": 8.5,
+            "text": "city."
           }
         ]
       }
@@ -201,33 +1205,209 @@
     "lines": [
       {
         "file": "month-0.mp3",
-        "duration": 7.62,
+        "duration": 8.444,
         "captions": [
           {
             "at": 0.0,
             "text": "From up here, the colours start to run together."
           },
           {
-            "at": 2.753,
+            "at": 3.08,
             "text": "Try reading the silhouette instead."
           },
           {
-            "at": 4.824,
+            "at": 5.52,
             "text": "Which month do you think packed in the most activity?"
+          }
+        ],
+        "words": [
+          {
+            "at": 0.0,
+            "text": "From"
+          },
+          {
+            "at": 0.24,
+            "text": "up"
+          },
+          {
+            "at": 0.4,
+            "text": "here,"
+          },
+          {
+            "at": 0.9,
+            "text": "the"
+          },
+          {
+            "at": 1.04,
+            "text": "colours"
+          },
+          {
+            "at": 1.46,
+            "text": "start"
+          },
+          {
+            "at": 1.76,
+            "text": "to"
+          },
+          {
+            "at": 1.9,
+            "text": "run"
+          },
+          {
+            "at": 2.14,
+            "text": "together."
+          },
+          {
+            "at": 3.08,
+            "text": "Try"
+          },
+          {
+            "at": 3.5,
+            "text": "reading"
+          },
+          {
+            "at": 3.8,
+            "text": "the"
+          },
+          {
+            "at": 3.94,
+            "text": "silhouette"
+          },
+          {
+            "at": 4.5,
+            "text": "instead."
+          },
+          {
+            "at": 5.52,
+            "text": "Which"
+          },
+          {
+            "at": 5.8,
+            "text": "month"
+          },
+          {
+            "at": 6.08,
+            "text": "do"
+          },
+          {
+            "at": 6.16,
+            "text": "you"
+          },
+          {
+            "at": 6.3,
+            "text": "think"
+          },
+          {
+            "at": 6.56,
+            "text": "packed"
+          },
+          {
+            "at": 7.02,
+            "text": "in"
+          },
+          {
+            "at": 7.12,
+            "text": "the"
+          },
+          {
+            "at": 7.24,
+            "text": "most"
+          },
+          {
+            "at": 7.6,
+            "text": "activity?"
           }
         ]
       },
       {
         "file": "month-1.mp3",
-        "duration": 5.912,
+        "duration": 6.54,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.04,
             "text": "Here's the answer."
           },
           {
-            "at": 1.409,
+            "at": 1.6,
             "text": "We added up every day in the month, not just the towers with lights on top."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.04,
+            "text": "Here's"
+          },
+          {
+            "at": 0.34,
+            "text": "the"
+          },
+          {
+            "at": 0.54,
+            "text": "answer."
+          },
+          {
+            "at": 1.6,
+            "text": "We"
+          },
+          {
+            "at": 1.9,
+            "text": "added"
+          },
+          {
+            "at": 2.18,
+            "text": "up"
+          },
+          {
+            "at": 2.52,
+            "text": "every"
+          },
+          {
+            "at": 2.84,
+            "text": "day"
+          },
+          {
+            "at": 3.16,
+            "text": "in"
+          },
+          {
+            "at": 3.24,
+            "text": "the"
+          },
+          {
+            "at": 3.36,
+            "text": "month,"
+          },
+          {
+            "at": 4.22,
+            "text": "not"
+          },
+          {
+            "at": 4.52,
+            "text": "just"
+          },
+          {
+            "at": 4.78,
+            "text": "the"
+          },
+          {
+            "at": 4.9,
+            "text": "towers"
+          },
+          {
+            "at": 5.34,
+            "text": "with"
+          },
+          {
+            "at": 5.52,
+            "text": "lights"
+          },
+          {
+            "at": 5.84,
+            "text": "on"
+          },
+          {
+            "at": 5.98,
+            "text": "top."
           }
         ]
       }
@@ -238,29 +1418,229 @@
     "lines": [
       {
         "file": "peak-0.mp3",
-        "duration": 6.488,
+        "duration": 7.006,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.08,
             "text": "Now narrow the frame to the busiest week."
           },
           {
-            "at": 2.455,
+            "at": 2.96,
             "text": "Seen from the end of the street, each roof is a step in a short staircase."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.08,
+            "text": "Now"
+          },
+          {
+            "at": 0.32,
+            "text": "narrow"
+          },
+          {
+            "at": 0.68,
+            "text": "the"
+          },
+          {
+            "at": 0.8,
+            "text": "frame"
+          },
+          {
+            "at": 1.18,
+            "text": "to"
+          },
+          {
+            "at": 1.34,
+            "text": "the"
+          },
+          {
+            "at": 1.46,
+            "text": "busiest"
+          },
+          {
+            "at": 1.92,
+            "text": "week."
+          },
+          {
+            "at": 2.96,
+            "text": "Seen"
+          },
+          {
+            "at": 3.26,
+            "text": "from"
+          },
+          {
+            "at": 3.42,
+            "text": "the"
+          },
+          {
+            "at": 3.56,
+            "text": "end"
+          },
+          {
+            "at": 3.7,
+            "text": "of"
+          },
+          {
+            "at": 3.8,
+            "text": "the"
+          },
+          {
+            "at": 3.92,
+            "text": "street,"
+          },
+          {
+            "at": 4.56,
+            "text": "each"
+          },
+          {
+            "at": 4.8,
+            "text": "roof"
+          },
+          {
+            "at": 5.12,
+            "text": "is"
+          },
+          {
+            "at": 5.26,
+            "text": "a"
+          },
+          {
+            "at": 5.34,
+            "text": "step"
+          },
+          {
+            "at": 5.76,
+            "text": "in"
+          },
+          {
+            "at": 5.88,
+            "text": "a"
+          },
+          {
+            "at": 5.98,
+            "text": "short"
+          },
+          {
+            "at": 6.3,
+            "text": "staircase."
           }
         ]
       },
       {
         "file": "peak-1.mp3",
-        "duration": 7.683,
+        "duration": 9.212,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.08,
             "text": "And here's the tallest tower of the year."
           },
           {
-            "at": 2.135,
+            "at": 2.96,
             "text": "A bright point marks a monthly high, or a day that stands out across the entire skyline."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.08,
+            "text": "And"
+          },
+          {
+            "at": 0.24,
+            "text": "here's"
+          },
+          {
+            "at": 0.68,
+            "text": "the"
+          },
+          {
+            "at": 0.84,
+            "text": "tallest"
+          },
+          {
+            "at": 1.28,
+            "text": "tower"
+          },
+          {
+            "at": 1.76,
+            "text": "of"
+          },
+          {
+            "at": 1.86,
+            "text": "the"
+          },
+          {
+            "at": 2.0,
+            "text": "year."
+          },
+          {
+            "at": 2.96,
+            "text": "A"
+          },
+          {
+            "at": 3.06,
+            "text": "bright"
+          },
+          {
+            "at": 3.4,
+            "text": "point"
+          },
+          {
+            "at": 3.8,
+            "text": "marks"
+          },
+          {
+            "at": 4.16,
+            "text": "a"
+          },
+          {
+            "at": 4.28,
+            "text": "monthly"
+          },
+          {
+            "at": 4.7,
+            "text": "high,"
+          },
+          {
+            "at": 5.56,
+            "text": "or"
+          },
+          {
+            "at": 5.82,
+            "text": "a"
+          },
+          {
+            "at": 5.92,
+            "text": "day"
+          },
+          {
+            "at": 6.16,
+            "text": "that"
+          },
+          {
+            "at": 6.38,
+            "text": "stands"
+          },
+          {
+            "at": 6.86,
+            "text": "out"
+          },
+          {
+            "at": 7.1,
+            "text": "across"
+          },
+          {
+            "at": 7.54,
+            "text": "the"
+          },
+          {
+            "at": 7.7,
+            "text": "entire"
+          },
+          {
+            "at": 8.24,
+            "text": "skyline."
           }
         ]
       }
@@ -271,37 +1651,241 @@
     "lines": [
       {
         "file": "streak-0.mp3",
-        "duration": 7.897,
+        "duration": 10.092,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.02,
             "text": "Forget height for a moment."
           },
           {
-            "at": 1.729,
+            "at": 2.08,
             "text": "Look for a route through the city without an empty plot."
           },
           {
-            "at": 4.824,
+            "at": 6.32,
             "text": "Where does the longest unbroken stretch begin and end?"
+          }
+        ],
+        "words": [
+          {
+            "at": 0.02,
+            "text": "Forget"
+          },
+          {
+            "at": 0.5,
+            "text": "height"
+          },
+          {
+            "at": 0.84,
+            "text": "for"
+          },
+          {
+            "at": 1.02,
+            "text": "a"
+          },
+          {
+            "at": 1.1,
+            "text": "moment."
+          },
+          {
+            "at": 2.08,
+            "text": "Look"
+          },
+          {
+            "at": 2.34,
+            "text": "for"
+          },
+          {
+            "at": 2.54,
+            "text": "a"
+          },
+          {
+            "at": 2.64,
+            "text": "route"
+          },
+          {
+            "at": 2.94,
+            "text": "through"
+          },
+          {
+            "at": 3.18,
+            "text": "the"
+          },
+          {
+            "at": 3.3,
+            "text": "city"
+          },
+          {
+            "at": 3.8,
+            "text": "without"
+          },
+          {
+            "at": 4.34,
+            "text": "an"
+          },
+          {
+            "at": 4.54,
+            "text": "empty"
+          },
+          {
+            "at": 4.88,
+            "text": "plot."
+          },
+          {
+            "at": 6.32,
+            "text": "Where"
+          },
+          {
+            "at": 6.64,
+            "text": "does"
+          },
+          {
+            "at": 6.84,
+            "text": "the"
+          },
+          {
+            "at": 6.98,
+            "text": "longest"
+          },
+          {
+            "at": 7.6,
+            "text": "unbroken"
+          },
+          {
+            "at": 8.2,
+            "text": "stretch"
+          },
+          {
+            "at": 8.66,
+            "text": "begin"
+          },
+          {
+            "at": 9.22,
+            "text": "and"
+          },
+          {
+            "at": 9.44,
+            "text": "end?"
           }
         ]
       },
       {
         "file": "streak-1.mp3",
-        "duration": 7.172,
+        "duration": 8.156,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.04,
             "text": "Trace the lit path."
           },
           {
-            "at": 1.495,
+            "at": 2.02,
             "text": "A low roof counts just as much as a high one here."
           },
           {
-            "at": 4.653,
+            "at": 5.58,
             "text": "All that matters is coming back the next day."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.04,
+            "text": "Trace"
+          },
+          {
+            "at": 0.46,
+            "text": "the"
+          },
+          {
+            "at": 0.62,
+            "text": "lit"
+          },
+          {
+            "at": 0.9,
+            "text": "path."
+          },
+          {
+            "at": 2.02,
+            "text": "A"
+          },
+          {
+            "at": 2.14,
+            "text": "low"
+          },
+          {
+            "at": 2.44,
+            "text": "roof"
+          },
+          {
+            "at": 2.76,
+            "text": "counts"
+          },
+          {
+            "at": 3.18,
+            "text": "just"
+          },
+          {
+            "at": 3.54,
+            "text": "as"
+          },
+          {
+            "at": 3.68,
+            "text": "much"
+          },
+          {
+            "at": 3.96,
+            "text": "as"
+          },
+          {
+            "at": 4.1,
+            "text": "a"
+          },
+          {
+            "at": 4.18,
+            "text": "high"
+          },
+          {
+            "at": 4.44,
+            "text": "one"
+          },
+          {
+            "at": 4.58,
+            "text": "here."
+          },
+          {
+            "at": 5.58,
+            "text": "All"
+          },
+          {
+            "at": 5.78,
+            "text": "that"
+          },
+          {
+            "at": 6.0,
+            "text": "matters"
+          },
+          {
+            "at": 6.48,
+            "text": "is"
+          },
+          {
+            "at": 6.6,
+            "text": "coming"
+          },
+          {
+            "at": 6.88,
+            "text": "back"
+          },
+          {
+            "at": 7.16,
+            "text": "the"
+          },
+          {
+            "at": 7.28,
+            "text": "next"
+          },
+          {
+            "at": 7.54,
+            "text": "day."
           }
         ]
       }
@@ -312,29 +1896,229 @@
     "lines": [
       {
         "file": "quiet-0.mp3",
-        "duration": 7.064,
+        "duration": 7.502,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.02,
             "text": "This is the quietest complete week on the map."
           },
           {
-            "at": 2.647,
+            "at": 3.26,
             "text": "Down here there's more sky between the buildings, and a little more room to breathe."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.02,
+            "text": "This"
+          },
+          {
+            "at": 0.48,
+            "text": "is"
+          },
+          {
+            "at": 0.62,
+            "text": "the"
+          },
+          {
+            "at": 0.82,
+            "text": "quietest"
+          },
+          {
+            "at": 1.42,
+            "text": "complete"
+          },
+          {
+            "at": 1.88,
+            "text": "week"
+          },
+          {
+            "at": 2.2,
+            "text": "on"
+          },
+          {
+            "at": 2.3,
+            "text": "the"
+          },
+          {
+            "at": 2.4,
+            "text": "map."
+          },
+          {
+            "at": 3.26,
+            "text": "Down"
+          },
+          {
+            "at": 3.58,
+            "text": "here"
+          },
+          {
+            "at": 3.84,
+            "text": "there's"
+          },
+          {
+            "at": 4.1,
+            "text": "more"
+          },
+          {
+            "at": 4.32,
+            "text": "sky"
+          },
+          {
+            "at": 4.7,
+            "text": "between"
+          },
+          {
+            "at": 5.02,
+            "text": "the"
+          },
+          {
+            "at": 5.12,
+            "text": "buildings,"
+          },
+          {
+            "at": 5.94,
+            "text": "and"
+          },
+          {
+            "at": 6.06,
+            "text": "a"
+          },
+          {
+            "at": 6.14,
+            "text": "little"
+          },
+          {
+            "at": 6.38,
+            "text": "more"
+          },
+          {
+            "at": 6.58,
+            "text": "room"
+          },
+          {
+            "at": 6.86,
+            "text": "to"
+          },
+          {
+            "at": 6.98,
+            "text": "breathe."
           }
         ]
       },
       {
         "file": "quiet-1.mp3",
-        "duration": 7.448,
+        "duration": 7.596,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.08,
             "text": "A calendar can tell us when something happened."
           },
           {
-            "at": 2.497,
+            "at": 2.86,
             "text": "It can't tell us how long a problem took to solve, or when the idea first arrived."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.08,
+            "text": "A"
+          },
+          {
+            "at": 0.16,
+            "text": "calendar"
+          },
+          {
+            "at": 0.76,
+            "text": "can"
+          },
+          {
+            "at": 0.94,
+            "text": "tell"
+          },
+          {
+            "at": 1.16,
+            "text": "us"
+          },
+          {
+            "at": 1.3,
+            "text": "when"
+          },
+          {
+            "at": 1.48,
+            "text": "something"
+          },
+          {
+            "at": 1.84,
+            "text": "happened."
+          },
+          {
+            "at": 2.86,
+            "text": "It"
+          },
+          {
+            "at": 2.98,
+            "text": "can't"
+          },
+          {
+            "at": 3.3,
+            "text": "tell"
+          },
+          {
+            "at": 3.54,
+            "text": "us"
+          },
+          {
+            "at": 3.66,
+            "text": "how"
+          },
+          {
+            "at": 3.84,
+            "text": "long"
+          },
+          {
+            "at": 4.06,
+            "text": "a"
+          },
+          {
+            "at": 4.14,
+            "text": "problem"
+          },
+          {
+            "at": 4.52,
+            "text": "took"
+          },
+          {
+            "at": 4.72,
+            "text": "to"
+          },
+          {
+            "at": 4.88,
+            "text": "solve,"
+          },
+          {
+            "at": 5.58,
+            "text": "or"
+          },
+          {
+            "at": 5.7,
+            "text": "when"
+          },
+          {
+            "at": 5.88,
+            "text": "the"
+          },
+          {
+            "at": 6.06,
+            "text": "idea"
+          },
+          {
+            "at": 6.54,
+            "text": "first"
+          },
+          {
+            "at": 6.8,
+            "text": "arrived."
           }
         ]
       }
@@ -345,33 +2129,221 @@
     "lines": [
       {
         "file": "night-0.mp3",
-        "duration": 6.211,
+        "duration": 7.244,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.02,
             "text": "At the December edge of the city, turn around."
           },
           {
-            "at": 2.732,
+            "at": 3.36,
             "text": "From here, the beginning of the year is a light in the distance."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.02,
+            "text": "At"
+          },
+          {
+            "at": 0.12,
+            "text": "the"
+          },
+          {
+            "at": 0.26,
+            "text": "December"
+          },
+          {
+            "at": 0.84,
+            "text": "edge"
+          },
+          {
+            "at": 1.02,
+            "text": "of"
+          },
+          {
+            "at": 1.12,
+            "text": "the"
+          },
+          {
+            "at": 1.24,
+            "text": "city,"
+          },
+          {
+            "at": 1.9,
+            "text": "turn"
+          },
+          {
+            "at": 2.2,
+            "text": "around."
+          },
+          {
+            "at": 3.36,
+            "text": "From"
+          },
+          {
+            "at": 3.6,
+            "text": "here,"
+          },
+          {
+            "at": 4.16,
+            "text": "the"
+          },
+          {
+            "at": 4.3,
+            "text": "beginning"
+          },
+          {
+            "at": 4.74,
+            "text": "of"
+          },
+          {
+            "at": 4.84,
+            "text": "the"
+          },
+          {
+            "at": 4.96,
+            "text": "year"
+          },
+          {
+            "at": 5.54,
+            "text": "is"
+          },
+          {
+            "at": 5.7,
+            "text": "a"
+          },
+          {
+            "at": 5.78,
+            "text": "light"
+          },
+          {
+            "at": 6.12,
+            "text": "in"
+          },
+          {
+            "at": 6.24,
+            "text": "the"
+          },
+          {
+            "at": 6.36,
+            "text": "distance."
           }
         ]
       },
       {
         "file": "night-1.mp3",
-        "duration": 8.26,
+        "duration": 10.284,
         "captions": [
           {
-            "at": 0.0,
+            "at": 0.06,
             "text": "This is Sujith Quintelier's skyline."
           },
           {
-            "at": 2.519,
+            "at": 3.32,
             "text": "The streets are yours now."
           },
           {
-            "at": 4.269,
+            "at": 5.5,
             "text": "Pick a roof, follow a colour, or find your own way back to January."
+          }
+        ],
+        "words": [
+          {
+            "at": 0.06,
+            "text": "This"
+          },
+          {
+            "at": 0.42,
+            "text": "is"
+          },
+          {
+            "at": 0.54,
+            "text": "Sujith"
+          },
+          {
+            "at": 0.98,
+            "text": "Quintelier's"
+          },
+          {
+            "at": 1.98,
+            "text": "skyline."
+          },
+          {
+            "at": 3.32,
+            "text": "The"
+          },
+          {
+            "at": 3.5,
+            "text": "streets"
+          },
+          {
+            "at": 4.0,
+            "text": "are"
+          },
+          {
+            "at": 4.14,
+            "text": "yours"
+          },
+          {
+            "at": 4.5,
+            "text": "now."
+          },
+          {
+            "at": 5.5,
+            "text": "Pick"
+          },
+          {
+            "at": 5.72,
+            "text": "a"
+          },
+          {
+            "at": 5.8,
+            "text": "roof,"
+          },
+          {
+            "at": 6.42,
+            "text": "follow"
+          },
+          {
+            "at": 6.78,
+            "text": "a"
+          },
+          {
+            "at": 6.86,
+            "text": "colour,"
+          },
+          {
+            "at": 7.56,
+            "text": "or"
+          },
+          {
+            "at": 7.74,
+            "text": "find"
+          },
+          {
+            "at": 8.02,
+            "text": "your"
+          },
+          {
+            "at": 8.3,
+            "text": "own"
+          },
+          {
+            "at": 8.52,
+            "text": "way"
+          },
+          {
+            "at": 8.94,
+            "text": "back"
+          },
+          {
+            "at": 9.2,
+            "text": "to"
+          },
+          {
+            "at": 9.36,
+            "text": "January."
           }
         ]
       }

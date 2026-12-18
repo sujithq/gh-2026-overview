@@ -41,8 +41,11 @@ it('keeps both shots, the narration and caption cues aligned through a branch', 
     expect(cue.shot.label).toBeTruthy()
     expect(readFileSync(`public/audio/${cue.file}`).length).toBeGreaterThan(1000)
     expect(script).toContain(cue.captions.map(c=>c.text).join(' '))
-    expect(cue.captions[0].at).toBe(0)
+    expect(readFileSync(`public/audio/${cue.file.replace('.mp3','.ogg')}`).toString('ascii',0,4)).toBe('OggS')
+    expect(cue.words.map(w=>w.text).join(' ')).toBe(cue.captions.map(c=>c.text).join(' '))
+    cue.words.forEach((w,i) => expect(w.at).toBeLessThan(cue.words[i+1]?.at ?? cue.duration))
     cue.captions.forEach((c,i) => {
+      expect(cue.words.some(w=>w.at === c.at && c.text.startsWith(w.text))).toBe(true)
       expect(c.at).toBeLessThan(cue.captions[i+1]?.at ?? cue.duration)
     })
   }
